@@ -3,6 +3,15 @@
 Was wir festgelegt haben und wo wir bewusst vom [Brief](BRIEF.md) abweichen, jeweils mit Begründung.
 Neueste Einträge oben.
 
+## 2026-12-02 · „Ort folgt in Kürze“ statt „München Innenstadt“, Sprachumschalter vorerst aus
+
+- Im Hero steht bei „Wo“ jetzt „München“ und darunter etwas zurückgenommen „Ort folgt in Kürze“. Mit „Innenstadt“
+  hätten Leute nach einem bestimmten Café gesucht, obwohl der Ort noch nicht feststeht. Auch die Beschreibung
+  für Suchmaschinen sagt nur noch „in München“.
+- **DE / EN ist ausgeblendet,** bis es die englische Seite gibt; „EN“ führte seit dem Launch auf eine 404-Seite.
+  Die englische Version kommt nach der Überarbeitung von Design und Inhalten, damit nicht jeder Text zweimal
+  angepasst werden muss.
+
 ## 2026-12-02 · Sofort live, samstags ab 11 Uhr, Domain builder.community
 
 - **Kein geschlossener Release am 01.01. mehr.** Es gibt keine Ankündigung vorher, am 01.01. kommt direkt das

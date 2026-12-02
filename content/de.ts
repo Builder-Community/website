@@ -7,7 +7,7 @@ export const de: Dictionary = {
   meta: {
     title: "Side Project Saturday · Munich Builder Community",
     description: (time) =>
-      `Jeden Samstag ${time} in der Münchner Innenstadt: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung.`,
+      `Jeden Samstag ${time} in München: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung.`,
     teaserTitle: (date) => `Munich Builder Community · ${date}`,
     teaserDescription: "Etwas startet in München.",
   },
@@ -23,7 +23,10 @@ export const de: Dictionary = {
     whenLabel: "Wann",
     whereLabel: "Wo",
     weekly: "Jeden Samstag",
-    place: "München Innenstadt",
+    city: "München",
+    // Bewusst kein Stadtteil: Solange der Ort nicht feststeht, soll niemand
+    // nach einem bestimmten Café suchen.
+    venuePending: "Ort folgt in Kürze",
     firstMeetup: "Erstes Treffen",
     nextMeetup: "Nächstes Treffen",
     cta: "WhatsApp-Community beitreten",

@@ -21,7 +21,9 @@ export type Dictionary = {
     whenLabel: string;
     whereLabel: string;
     weekly: string;
-    place: string;
+    // „Wo“ in zwei Zeilen: Stadt, darunter der Hinweis, dass der Ort noch folgt
+    city: string;
+    venuePending: string;
     firstMeetup: string;
     nextMeetup: string;
     cta: string;

@@ -47,7 +47,9 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
 
   return (
     <>
-      <Header locale={locale} languageNav={t.header.languageNav} stamp />
+      {/* Ohne languageNav kein Sprachumschalter: Den gibt es erst wieder,
+          wenn die englische Seite (/en) gebaut ist. Sonst führt „EN“ ins Leere. */}
+      <Header locale={locale} stamp />
       <main id="inhalt">
         <Hero
           t={t.hero}
