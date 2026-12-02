@@ -16,7 +16,7 @@
 
 ## 1. Worum es geht
 
-builder.community ist eine Community für Menschen, die eigene Projekte umsetzen. Los geht es in München mit **Side Project Saturday**: Jeden Samstag ab 11 Uhr trifft man sich in einem Café in der Münchner Innenstadt, trinkt Kaffee, erzählt von seinen Projekten und arbeitet, wer mag, gemeinsam weiter.
+builder.community ist eine Community für Menschen, die eigene Projekte umsetzen. Los geht es in München mit **Side Project Saturday**: Jeden Samstag ab 11 Uhr trifft man sich in einem Café in München, trinkt Kaffee, erzählt von seinen Projekten und arbeitet, wer mag, gemeinsam weiter.
 
 - Nicht nur Tech: Apps genauso wie Run Clubs, Podcasts, Vereine oder Kunstprojekte.
 - Kostenlos, ohne Anmeldung.
@@ -191,7 +191,7 @@ Auf einem iPhone (390 × 844) muss ohne Scrollen sichtbar sein: Name, was es ist
 - Kleine Zeile darüber: Side Project Saturday
 - H1: Munich Builder Community
 - Lead: Einmal pro Woche treffen wir uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.
-- Fakten: Jeden Samstag · ab 11 Uhr · München Innenstadt
+- Fakten: Jeden Samstag · ab 11 Uhr · München, darunter zurückgenommen „Ort folgt in Kürze“, bis der Ort feststeht
 - Termin-Hinweis je nach Zustand: „Erstes Treffen: Sa, 16. Januar" bzw. „Nächstes Treffen: Sa, 23. Januar"
 - Haupt-Button: WhatsApp-Community beitreten
 - Zweiter Link: Instagram ansehen →
@@ -284,7 +284,7 @@ Deutsch ist Standard (`/`), Englisch liegt unter `/en`. Beide Wörterbücher tei
 - Hero mit `100svh` statt `100vh`, damit nichts springt, wenn die Browserleiste ein- und ausfährt.
 - Tippflächen mindestens 44 × 44 px, kein horizontales Scrollen, Test ab 360 px Breite.
 - Sichtbare Fokus-Ringe (sky), Skip-Link „Zum Inhalt springen", genau eine H1 pro Seite.
-- **Meta:** Titel „Side Project Saturday · Munich Builder Community", Beschreibung „Jeden Samstag ab 11 Uhr in der Münchner Innenstadt: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung." Im Teaser: „Munich Builder Community · 01.01." und „Etwas startet in München." Jeweils auch auf Englisch.
+- **Meta:** Titel „Side Project Saturday · Munich Builder Community", Beschreibung „Jeden Samstag ab 11 Uhr in München: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung." Im Teaser: „Munich Builder Community · 01.01." und „Etwas startet in München." Jeweils auch auf Englisch.
 - **Link-Vorschau:** OG-Bild 1200 × 630 mit `next/og` im Branding (Navy, B, „Side Project Saturday · München · Samstags ab 11 Uhr"), im Teaser eine eigene Version mit „01.01.". Das OG-Bild muss mit dem Zustand wechseln.
 - **Kalender:** Route `/termin.ics` für das nächste Treffen (Zeiten in UTC, stabile UID, Ort sobald bekannt), dazu ein Google-Kalender-Link.
 - **Strukturierte Daten:** JSON-LD `Event` für das nächste Treffen, sobald der Ort bekannt ist (`isAccessibleForFree: true`, `eventAttendanceMode: OfflineEventAttendanceMode`).

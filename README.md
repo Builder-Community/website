@@ -1,7 +1,7 @@
 # builder.community · Website
 
 Website von **Side Project Saturday**, dem wöchentlichen Treffen der Munich Builder Community:
-jeden Samstag ab 11 Uhr in einem Café in der Münchner Innenstadt.
+jeden Samstag ab 11 Uhr in einem Café in München.
 
 Produktion: [builder.community](https://builder.community) ·
 Anforderungen: [docs/BRIEF.md](docs/BRIEF.md) ·
