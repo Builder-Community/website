@@ -3,6 +3,19 @@
 Was wir festgelegt haben und wo wir bewusst vom [Brief](BRIEF.md) abweichen, jeweils mit Begründung.
 Neueste Einträge oben.
 
+## 2026-12-02 · Sofort live, samstags ab 11 Uhr, Domain builder.community
+
+- **Kein geschlossener Release am 01.01. mehr.** Es gibt keine Ankündigung vorher, am 01.01. kommt direkt das
+  Video, das die Idee erklärt. Deshalb ist die volle Seite seit dem 02.12.2026 live (`launchAt`), der Teaser ist
+  vorbei. Zunächst mit Kopfzeile und Hero, die alle Kerninfos enthalten; die restlichen Abschnitte folgen bis zum
+  01.01.
+- **Ort „folgt in Kürze“.** `venueRevealAt` = `launchAt`: Der Ort erscheint, sobald er eingetragen ist.
+- **Samstags ab 11 Uhr** (vorher 10–13 Uhr). Auf der Seite steht nur der Beginn, weil die Dauer offen ist; die
+  FAQ fragt deshalb „Muss ich die ganze Zeit bleiben?“. Intern endet ein Treffen um 12:30 Uhr: für
+  Kalendereinträge und um danach auf den nächsten Samstag umzuschalten. `formatTimeRange` ist durch
+  `formatStartTime` ersetzt.
+- **Domain builder.community** statt munich.builder.community. www und munich leiten dorthin weiter.
+
 ## 2026-11-25 · Textschrift DM Sans statt Instrument Sans
 
 - Die Textschrift ist jetzt **DM Sans**. Instrument Sans gibt es in Canva nicht, DM Sans schon. So nutzen Website
