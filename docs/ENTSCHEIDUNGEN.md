@@ -5,21 +5,27 @@ Neueste Einträge oben.
 
 ## 2026-12-02 · Design-Überarbeitung und alle Abschnitte der Startseite
 
-- **Reihenfolge:** Hero → Worum es geht → So läuft ein Samstag → Warum jetzt? → Zitat → Fragen & Antworten →
-  Erstes bzw. nächstes Treffen → Kontakt → Fußzeile. Die Flächen wechseln: Navy, Creme, Creme, Navy, Hellblau,
-  Creme, Navy. Die Farbwechsel gliedern die Seite, ohne Karten und Schatten.
-- **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`). Über
-  jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich (Grafik, deshalb auch auf Creme
-  erlaubt). Große Ziffern 01/02/03 im Ablauf, feine Linien als Struktur.
-- **Handgemachte Momente:** Die Projekt-Beispiele sind leicht gedrehte Sticker in Navy und Hellblau; „etwas, das
-  noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter.
-- **„Warum jetzt?“** (Text von Johannes, sprachlich geschliffen) steht als Abschnitt auf der Startseite statt auf
-  einer eigenen Seite, direkt vor dem Thoreau-Zitat, das denselben Gedanken aufgreift. Die meisten kommen übers
-  Handy und scrollen lieber, als Unterseiten zu öffnen; ein Menü braucht es so weiterhin nicht.
+- **Alles zielt auf das erste Treffen.** Kein „einmal pro Woche“, kein „jeden Samstag“: Wie oft es danach
+  weitergeht, ist offen (geplant: 2. und 4. Samstag im Monat). Im Hero heißt die erste Spalte „Erstes Treffen:
+  Sa, 16. Januar, ab 11 Uhr“, die Beschreibung für Suchmaschinen nennt dasselbe. Das Treffen steht nur einmal auf
+  der Seite, ohne eigenen Abschnitt am Ende.
+- **Reihenfolge:** Hero → Worum es geht → So läuft ein Samstag → Warum jetzt? → Fragen & Antworten → Zitat →
+  Kontakt → Fußzeile. Das Zitat ist der Schlussgedanke nach den Fragen.
+- **Farben wie ein Buch mit dunklem Einband:** Navy oben (Hero) und unten (Zitat, Kontakt, Fußzeile), dazwischen
+  durchgehend Creme, die Kapitel getrennt durch feine Linien. Nur zwei Farbwechsel statt sieben. Hellblau ist
+  keine Fläche mehr (es beißt sich als Fläche mit dem warmen Creme), sondern nur Farbe für Links auf Navy.
+- **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`, auch
+  beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich (Grafik, deshalb
+  auch auf Creme erlaubt). Große Ziffern 01/02/03 im Ablauf. Abstände ca. 110px zwischen Abschnitten auf dem Handy,
+  160px auf dem Desktop.
+- **Handgemachte Momente:** Die Projekt-Beispiele sind leicht gedrehte Sticker, abwechselnd Navy gefüllt und
+  umrandet; „etwas, das noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter.
+- **„Warum jetzt?“** (Text von Johannes) steht als Abschnitt auf der Startseite statt auf einer eigenen Seite. Die
+  Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort: „Wo andere
+  Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“ Die Absätze danach sind
+  Johannes' Text.
 - **Zitat** mit deutschen Anführungszeichen, das öffnende hängt in den Rand. Ein großes dekoratives „ oben links
   las sich wie zwei Kommas.
-- **Treffen-Finale:** Datum groß in Orange wie im Teaser, darunter Wochentag, Beginn, Ort und „Danach jeden
-  Samstag“. Der Button ist dort creme, damit es höchstens zwei orange Momente pro Bildschirm gibt.
 - **Kontakt:** Die E-Mail-Adresse selbst ist der große Link (Betreff vorausgefüllt), darunter „Side Project
   Saturday in deiner Stadt starten“. Statt zwei Buttons, weil man die Adresse so auch sieht und abschreiben kann.
 - **Fragen & Antworten neu:** zusätzlich „Wo genau findet es statt?“ (Ort folgt, zuerst in WhatsApp und auf
