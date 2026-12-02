@@ -35,9 +35,9 @@ export type Dictionary = {
     // Fett gesetzter erster Satz des Absatzes
     lead: string;
     text: string;
-    // Bildunterschrift unter dem Laptop mit den Stickern
+    // Unsichtbare Beschriftung der Sticker für Screenreader
     examplesLabel: string;
-    // Das letzte Beispiel erscheint gestrichelt, wie ein Platzhalter
+    // Das letzte Beispiel („Dein Projekt“) erscheint gestrichelt, wie ein Platzhalter
     examples: string[];
   };
   steps: {
@@ -58,6 +58,9 @@ export type Dictionary = {
   quote: {
     // Name des Abschnitts für Screenreader
     label: string;
+    // Anführungszeichen der Sprache; sie werden orange hervorgehoben
+    open: string;
+    close: string;
     text: string;
     author: string;
     source: string;

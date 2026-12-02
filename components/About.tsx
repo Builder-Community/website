@@ -15,11 +15,10 @@ const stickers = [
   "-rotate-1 border-2 border-sky font-display font-bold text-sky",
 ];
 
-// Das letzte Beispiel („etwas, das noch keinen Namen hat“) ist gestrichelt,
-// wie ein Platzhalter für die eigene Idee. Etwas kleiner, damit der lange Text
-// auch auf schmalen Handys in eine Zeile passt.
+// Das letzte Beispiel („Dein Projekt“) ist gestrichelt: der freie Platz auf dem
+// Laptop, wie ein Platzhalter für die eigene Idee.
 const placeholderSticker =
-  "rotate-1 border-2 border-dashed border-cream/50 text-sm font-semibold text-cream/80";
+  "rotate-1 border-2 border-dashed border-cream/60 font-display font-bold";
 
 type AboutProps = {
   t: Dictionary["about"];
@@ -32,10 +31,14 @@ export function About({ t }: AboutProps) {
   const lastIndex = t.examples.length - 1;
   return (
     <Section id="worum-es-geht" kicker={t.kicker} title={t.title}>
-      <figure>
-        {/* Der Deckel, von hinten gesehen */}
+      <div>
+        {/* Der Deckel, von hinten gesehen. Die Sticker sprechen für sich; die
+            Beschriftung ist nur für Screenreader da. */}
         <div className="flex min-h-64 items-center justify-center rounded-[1rem] border-2 border-cream/15 bg-cream/[0.04] px-3 py-8 sm:px-5">
-          <ul className="flex flex-wrap items-center justify-center gap-x-3 gap-y-4">
+          <ul
+            aria-label={t.examplesLabel}
+            className="flex flex-wrap items-center justify-center gap-x-3 gap-y-4"
+          >
             {/* Der B-Sticker der Community, reine Dekoration */}
             <li
               aria-hidden="true"
@@ -62,10 +65,7 @@ export function About({ t }: AboutProps) {
           aria-hidden="true"
           className="mx-4 h-2 rounded-b-brand bg-cream/15"
         />
-        <figcaption className="mt-3 text-sm text-cream/60">
-          {t.examplesLabel}
-        </figcaption>
-      </figure>
+      </div>
       <p className="mt-10 max-w-text text-lead text-cream/85">
         <strong className="font-semibold text-cream">{t.lead}</strong> {t.text}
       </p>

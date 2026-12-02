@@ -21,32 +21,19 @@ type SectionProps = {
   id: string;
   kicker: string;
   title: string;
-  // Feine Linie oben als Grenze zum Abschnitt davor. Nur direkt nach dem
-  // hellblauen Zitat entfällt sie, dort ist die Farbe selbst die Grenze.
-  divider?: boolean;
   children: ReactNode;
 };
 
 // Grundgerüst der Abschnitte. Navy ist die Grundfarbe der Marke, wie im Hero, im
 // Teaser und auf Instagram, und bleibt über die ganze Seite gleich. Nach „Don't
 // make me think“ (Steve Krug) braucht jeder Bereich eine klare Grenze und eine
-// klare Überschrift: Das leisten die feine Linie und die immer gleiche Kopfzeile.
+// klare Überschrift: Das leisten die feine Linie oben und die immer gleiche Kopfzeile.
 // Auf dem Handy steht die Überschrift über dem Inhalt, ab Tablet links daneben.
 // Abstände: oben und unten je 56px (Desktop 80px), mit der Linie in der Mitte.
-export function Section({
-  id,
-  kicker,
-  title,
-  divider = true,
-  children,
-}: SectionProps) {
+export function Section({ id, kicker, title, children }: SectionProps) {
   return (
     <section id={id} aria-labelledby={`${id}-titel`} className="surface-navy">
-      <Container
-        className={`grid reveal gap-8 py-14 md:grid-cols-12 md:gap-x-10 md:py-20 ${
-          divider ? "border-t border-cream/15" : ""
-        }`}
-      >
+      <Container className="grid reveal gap-8 border-t border-cream/15 py-14 md:grid-cols-12 md:gap-x-10 md:py-20">
         <header className="md:col-span-5">
           <Kicker>{kicker}</Kicker>
           <h2 id={`${id}-titel`} className="mt-4 text-heading font-extrabold">

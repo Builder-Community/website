@@ -58,8 +58,7 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
 
   // Reihenfolge: Hero mit dem Treffen, dann was, wie, warum und Fragen, zum
   // Schluss das Zitat und der Kontakt. Durchgehend Navy wie im Hero, die
-  // Abschnitte getrennt durch feine Linien; das Zitat auf Hellblau ist das einzige
-  // farbige Band. Das Treffen steht nur oben.
+  // Abschnitte getrennt durch feine Linien. Das Treffen steht nur oben.
   return (
     <>
       {/* Ohne languageNav kein Sprachumschalter: Den gibt es erst wieder,

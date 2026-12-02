@@ -37,8 +37,8 @@ export const de: Dictionary = {
     // Johannes' Satz aus dem Teaser: beantwortet sofort „Ist das was für mich?“
     title: "Für alle, die eine Idee zum Leben erwecken wollen.",
     lead: "Gemeinsam sind wir stärker.",
-    text: "Wir bauen an Dingen, die uns begeistern, und schaffen damit einen Mehrwert für unsere Zukunft und die Gemeinschaft. Dafür musst du nichts mit Code am Hut haben. Du brauchst nur den inneren Antrieb, eine Idee zum Leben zu erwecken – das Umfeld, das dich dabei unterstützt, findest du hier. Denn der Austausch ist das, was Ideen wirklich weiterbringt.",
-    examplesLabel: "Woran hier gebaut wird, zum Beispiel",
+    text: "Wir bauen an Dingen, die uns begeistern, und schaffen damit einen Mehrwert für unsere Zukunft und die Gemeinschaft. Dafür musst du nichts mit Code am Hut haben. Du brauchst nur den inneren Antrieb, eine Idee zum Leben zu erwecken. Das Umfeld, das dich dabei unterstützt, findest du hier. Denn der Austausch ist das, was Ideen wirklich weiterbringt.",
+    examplesLabel: "Beispiele für Projekte",
     examples: [
       "App",
       "Run Club",
@@ -47,7 +47,7 @@ export const de: Dictionary = {
       "Kunstprojekt",
       "Verein",
       "Event-Reihe",
-      "etwas, das noch keinen Namen hat",
+      "Dein Projekt",
     ],
   },
   steps: {
@@ -73,14 +73,16 @@ export const de: Dictionary = {
       "Die Munich Builder Community ist aus einer Überzeugung entstanden: Wo andere Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.",
     paragraphs: [
       "Was können wir jetzt beitragen, um München, Deutschland, Europa und die Welt ein Stück besser zu machen? Wir glauben: Es braucht umso mehr Menschen, die ihre Träume verwirklichen. Denn wenn dir etwas wirklich wichtig ist, setzt du Energie frei, die sonst vielleicht nie ihr volles Potenzial entfalten würde. Genau daraus entstehen die Erfolge, die Deutschland jetzt braucht.",
-      "Ob Schauspielerin, Astronaut, Gründerin oder etwas ganz anderes: Jetzt ist die beste Zeit, unsere Träume gemeinsam voranzubringen – und die Welt auf unsere eigene Art ein kleines bisschen besser zu machen.",
+      "Ob Schauspielerin, Astronaut, Gründerin oder etwas ganz anderes: Jetzt ist die beste Zeit, unsere Träume gemeinsam voranzubringen und die Welt auf unsere eigene Art ein kleines bisschen besser zu machen.",
     ],
   },
   quote: {
     label: "Zitat",
     // Quelle geprüft: Schlusskapitel von „Walden“. Wird oft anderen zugeschrieben.
-    // Mit den Anführungszeichen der Sprache: „…“ auf Deutsch, “…” auf Englisch
-    text: "„Wenn man vertrauensvoll in Richtung seiner Träume voranschreitet und sich bemüht, das Leben zu verwirklichen, das man sich vorstellt, werden sich Erfolge einstellen, die man in gewöhnlichen Stunden nicht für möglich hielt.“",
+    // Anführungszeichen der Sprache: „…“ auf Deutsch, “…” auf Englisch
+    open: "„",
+    close: "“",
+    text: "Wenn man vertrauensvoll in Richtung seiner Träume voranschreitet und sich bemüht, das Leben zu verwirklichen, das man sich vorstellt, werden sich Erfolge einstellen, die man in gewöhnlichen Stunden nicht für möglich hielt.",
     author: "Henry David Thoreau",
     source: "Walden",
     year: "1854",
@@ -142,7 +144,7 @@ export const de: Dictionary = {
   contact: {
     kicker: "Kontakt",
     title: "Fragen? Schreib uns.",
-    text: "Ob Frage zum Ablauf oder Lust, Side Project Saturday in deiner Stadt zu starten – wir freuen uns auf deine Nachricht.",
+    text: "Ob Frage zum Ablauf oder Lust, Side Project Saturday in deiner Stadt zu starten: Wir freuen uns auf deine Nachricht.",
     questionSubject: "Frage zu Side Project Saturday",
     citySubject: "Side Project Saturday in meiner Stadt",
     cityLink: "Side Project Saturday in deiner Stadt starten",
