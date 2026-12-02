@@ -7,7 +7,7 @@ type HeroProps = {
   t: Dictionary["hero"];
   // Beginn, z. B. „ab 11 Uhr“ (aus campaign.ts formatiert)
   time: string;
-  // z. B. { label: "Erstes Treffen", day: "Sa, 28. November" }
+  // z. B. { label: "Erstes Treffen", day: "Sa, 16. Januar" }
   meetup: { label: string; day: string };
   whatsappUrl: string;
   instagramUrl: string;
@@ -41,14 +41,16 @@ export function Hero({
         </div>
 
         <div className="lg:col-span-5">
-          {/* Wann und wo: zwei Spalten mit Beschriftung, getrennt durch feine Linien */}
+          {/* Das erste Treffen und wo: zwei Spalten mit Beschriftung, getrennt
+              durch feine Linien. Ein fester Rhythmus wird bewusst noch nicht
+              angekündigt, alles zielt auf das erste Treffen. */}
           <dl className="mt-7 grid grid-cols-2 border-y border-cream/15">
             <div className="py-3.5 pr-4">
               <dt className="text-kicker font-semibold text-cream/55 uppercase">
-                {t.whenLabel}
+                {meetup.label}
               </dt>
               <dd className="mt-1.5 font-semibold">
-                {t.weekly}
+                {meetup.day}
                 <br />
                 {time}
               </dd>
@@ -65,12 +67,6 @@ export function Hero({
                   {t.venuePending}
                 </span>
               </dd>
-            </div>
-            <div className="col-span-2 flex flex-wrap items-baseline justify-between gap-x-4 border-t border-cream/15 py-3">
-              <dt className="text-kicker font-semibold text-cream/55 uppercase">
-                {meetup.label}
-              </dt>
-              <dd className="font-semibold">{meetup.day}</dd>
             </div>
           </dl>
 

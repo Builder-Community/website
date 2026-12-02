@@ -34,7 +34,9 @@ export const campaign = {
   // Erstes Treffen (fest)
   firstMeetup: "2027-01-16",
 
-  // Jeden Samstag (6) ab 11 Uhr. Wochentage: 0 = Sonntag … 6 = Samstag
+  // Samstags (6) ab 11 Uhr. Wochentage: 0 = Sonntag … 6 = Samstag
+  // Wie oft es nach dem ersten Treffen weitergeht, ist noch offen (geplant: 2. und
+  // 4. Samstag im Monat). Bis das eingebaut ist, rechnet die Seite mit jedem Samstag.
   // Auf der Seite steht nur der Beginn („ab 11 Uhr“), weil die Dauer offen ist.
   // Das Ende braucht die Seite trotzdem: für Kalendereinträge und um nach dem
   // Treffen auf den nächsten Samstag umzuschalten.

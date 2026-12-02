@@ -2,17 +2,18 @@ import type { Dictionary } from "@/content/types";
 import { Section } from "./Section";
 
 // Die Projekt-Beispiele als Sticker, wie auf einem Laptop: leicht und
-// unterschiedlich gedreht, abwechselnd Navy und Hellblau.
+// unterschiedlich gedreht, abwechselnd gefüllt und umrandet, alles in Navy.
+// Alle haben einen Rand, damit gefüllte und umrandete gleich groß sind.
 const stickers = [
-  "-rotate-2 bg-navy text-cream",
-  "rotate-1 bg-sky text-navy",
-  "-rotate-1 bg-navy text-cream",
-  "rotate-2 bg-sky text-navy",
+  "-rotate-2 border-navy bg-navy text-cream",
+  "rotate-1 border-navy text-navy",
+  "-rotate-1 border-navy bg-navy text-cream",
+  "rotate-2 border-navy text-navy",
 ];
 
 // Das letzte Beispiel („etwas, das noch keinen Namen hat“) ist gestrichelt,
 // wie ein Platzhalter für die eigene Idee.
-const placeholderSticker = "rotate-1 border-2 border-dashed border-navy/40";
+const placeholderSticker = "rotate-1 border-dashed border-navy/40";
 
 type AboutProps = {
   t: Dictionary["about"];
@@ -34,7 +35,7 @@ export function About({ t }: AboutProps) {
         {t.examples.map((example, index) => (
           <li
             key={example}
-            className={`rounded-brand px-3.5 py-2 text-[0.9375rem] font-semibold ${
+            className={`rounded-brand border-2 px-3.5 py-2 text-[0.9375rem] font-semibold ${
               index === lastIndex
                 ? placeholderSticker
                 : stickers[index % stickers.length]

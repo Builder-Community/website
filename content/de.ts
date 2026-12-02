@@ -6,8 +6,8 @@ import type { Dictionary } from "./types";
 export const de: Dictionary = {
   meta: {
     title: "Side Project Saturday · Munich Builder Community",
-    description: (time) =>
-      `Jeden Samstag ${time} in München: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung.`,
+    description: (meetup) =>
+      `${meetup} in München. Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung.`,
     teaserTitle: (date) => `Munich Builder Community · ${date}`,
     teaserDescription: "Etwas startet in München.",
   },
@@ -19,10 +19,10 @@ export const de: Dictionary = {
     // Name der Community: englisch wie der Instagram-Account @munich.builders,
     // passend zu „builder.community“ und „Side Project Saturday“
     title: "Munich Builder Community",
-    lead: "Einmal pro Woche treffen wir uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.",
-    whenLabel: "Wann",
+    // Bewusst ohne Rhythmus („einmal pro Woche“): Wie oft es nach dem ersten
+    // Treffen weitergeht, ist noch offen.
+    lead: "Wir treffen uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.",
     whereLabel: "Wo",
-    weekly: "Jeden Samstag",
     city: "München",
     // Bewusst kein Stadtteil: Solange der Ort nicht feststeht, soll niemand
     // nach einem bestimmten Café suchen.
@@ -68,7 +68,7 @@ export const de: Dictionary = {
     kicker: "Hintergrund",
     title: "Warum jetzt?",
     intro:
-      "Die Munich Builder Community ist aus einer Überzeugung entstanden: Dass Deutschland und Europa als Industriestandort an Attraktivität verlieren, ist auch eine Chance.",
+      "Die Munich Builder Community ist aus einer Überzeugung entstanden: Wo andere Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.",
     paragraphs: [
       "Was können wir jetzt beitragen, um München, Deutschland, Europa und die Welt ein Stück besser zu machen? Wir glauben: Es braucht umso mehr Menschen, die ihre Träume verwirklichen. Denn wenn dir etwas wirklich wichtig ist, setzt du Energie frei, die sonst vielleicht nie ihr volles Potenzial entfalten würde. Genau daraus entstehen die Erfolge, die Deutschland jetzt braucht.",
       "Ob Schauspielerin, Astronaut, Gründerin oder etwas ganz anderes: Jetzt ist die beste Zeit, unsere Träume gemeinsam voranzubringen – und die Welt auf unsere eigene Art ein kleines bisschen besser zu machen.",
@@ -137,11 +137,8 @@ export const de: Dictionary = {
       },
     ],
   },
-  meetup: {
-    weekday: "Samstag",
-    afterwards: "Danach jeden Samstag.",
-  },
   contact: {
+    kicker: "Kontakt",
     title: "Fragen? Schreib uns.",
     text: "Ob Frage zum Ablauf oder Lust, Side Project Saturday in deiner Stadt zu starten – wir freuen uns auf deine Nachricht.",
     questionSubject: "Frage zu Side Project Saturday",

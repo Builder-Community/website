@@ -16,7 +16,13 @@ import { getCampaignState, getNextMeetup } from "@/lib/state";
 export async function generateMetadata(): Promise<Metadata> {
   "use cache";
   cacheLife("campaign");
-  return homeMetadata(de, "de", getCampaignState(new Date(), campaign));
+  const now = new Date();
+  return homeMetadata(
+    de,
+    "de",
+    getCampaignState(now, campaign),
+    getNextMeetup(now, campaign),
+  );
 }
 
 export default async function HomePage() {

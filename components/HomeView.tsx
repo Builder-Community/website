@@ -15,7 +15,6 @@ import { Faq } from "./Faq";
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { Hero } from "./Hero";
-import { NextMeetup } from "./NextMeetup";
 import { Placeholder } from "./Placeholder";
 import { Quote } from "./Quote";
 import { Steps } from "./Steps";
@@ -56,9 +55,9 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
   const time = formatStartTime(campaign.weekly.start, locale);
   const meetupLabel = meetup.isFirst ? t.hero.firstMeetup : t.hero.nextMeetup;
 
-  // Reihenfolge der Seite: was, wie, warum, Zitat, Fragen, dann noch einmal das
-  // Treffen mit Button und zum Schluss Kontakt. Die Flächen wechseln dabei:
-  // Navy, Creme, Navy, Hellblau, Creme, Navy.
+  // Reihenfolge: Hero mit dem Treffen, dann was, wie, warum und Fragen, zum
+  // Schluss das Zitat und der Kontakt. Wie ein Buch mit dunklem Einband: Navy
+  // oben und unten, dazwischen durchgehend Creme. Das Treffen steht nur oben.
   return (
     <>
       {/* Ohne languageNav kein Sprachumschalter: Den gibt es erst wieder,
@@ -78,21 +77,8 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
         <About t={t.about} />
         <Steps t={t.steps} time={time} />
         <Why t={t.why} />
-        <Quote t={t.quote} />
         <Faq t={t.faq} />
-        <NextMeetup
-          label={meetupLabel}
-          date={{
-            // Mittags UTC: So bleibt es in jeder Zeitzone derselbe Kalendertag.
-            label: formatShortDate(`${meetup.date}T12:00:00Z`, locale),
-            dateTime: meetup.date,
-          }}
-          when={`${t.meetup.weekday}, ${time}`}
-          where={`${t.hero.city} · ${t.hero.venuePending}`}
-          afterwards={t.meetup.afterwards}
-          cta={t.hero.cta}
-          whatsappUrl={links.whatsapp}
-        />
+        <Quote t={t.quote} />
         <Contact t={t.contact} email={links.email} />
       </main>
       <Footer
@@ -105,12 +91,13 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
   );
 }
 
-// Seitentitel und Beschreibung je Zustand. Im Teaser z. B.
-// „Munich Builder Community · 01.01.“ und „Etwas startet in München.“
+// Seitentitel und Beschreibung je Zustand. Die Beschreibung nennt das Treffen,
+// z. B. „Erstes Treffen: Sa, 16. Januar, ab 11 Uhr in München. …“
 export function homeMetadata(
   t: Dictionary,
   locale: Locale,
   state: CampaignState,
+  meetup: Meetup,
 ): Metadata {
   if (state === "placeholder") {
     return { title: "builder.community", robots: { index: false } };
@@ -121,10 +108,11 @@ export function homeMetadata(
       description: t.meta.teaserDescription,
     };
   }
+  const label = meetup.isFirst ? t.hero.firstMeetup : t.hero.nextMeetup;
+  const day = formatMeetupDay(meetup.date, locale);
+  const time = formatStartTime(campaign.weekly.start, locale);
   return {
     title: t.meta.title,
-    description: t.meta.description(
-      formatStartTime(campaign.weekly.start, locale),
-    ),
+    description: t.meta.description(`${label}: ${day}, ${time}`),
   };
 }

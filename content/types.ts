@@ -1,12 +1,13 @@
 // Gemeinsamer Typ für alle Sprachen. Fehlt in einer Sprache ein Text,
 // meldet TypeScript beim Build einen Fehler.
 // Daten und Uhrzeiten stehen nie in den Texten, sondern kommen aus
-// content/campaign.ts und werden eingesetzt (z. B. description(time)).
+// content/campaign.ts und werden eingesetzt (z. B. description(meetup)).
 export type Dictionary = {
   meta: {
-    // Seitentitel und Beschreibung für Suchmaschinen und Linkvorschauen
+    // Seitentitel und Beschreibung für Suchmaschinen und Linkvorschauen.
+    // description bekommt das Treffen, z. B. „Erstes Treffen: Sa, 16. Januar, ab 11 Uhr“
     title: string;
-    description: (time: string) => string;
+    description: (meetup: string) => string;
     teaserTitle: (date: string) => string;
     teaserDescription: string;
   };
@@ -18,9 +19,7 @@ export type Dictionary = {
     kicker: string;
     title: string;
     lead: string;
-    whenLabel: string;
     whereLabel: string;
-    weekly: string;
     // „Wo“ in zwei Zeilen: Stadt, darunter der Hinweis, dass der Ort noch folgt
     city: string;
     venuePending: string;
@@ -65,11 +64,8 @@ export type Dictionary = {
     title: string;
     items: { question: string; answer: string }[];
   };
-  meetup: {
-    weekday: string;
-    afterwards: string;
-  };
   contact: {
+    kicker: string;
     title: string;
     text: string;
     // Betreffzeilen der E-Mails
