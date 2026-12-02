@@ -56,8 +56,9 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
   const meetupLabel = meetup.isFirst ? t.hero.firstMeetup : t.hero.nextMeetup;
 
   // Reihenfolge: Hero mit dem Treffen, dann was, wie, warum und Fragen, zum
-  // Schluss das Zitat und der Kontakt. Wie ein Buch mit dunklem Einband: Navy
-  // oben und unten, dazwischen durchgehend Creme. Das Treffen steht nur oben.
+  // Schluss das Zitat und der Kontakt. Durchgehend Navy wie im Hero, die
+  // Abschnitte getrennt durch feine Linien; das Zitat auf Hellblau ist das einzige
+  // farbige Band. Das Treffen steht nur oben.
   return (
     <>
       {/* Ohne languageNav kein Sprachumschalter: Den gibt es erst wieder,

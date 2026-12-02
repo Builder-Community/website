@@ -10,16 +10,13 @@ type FaqProps = {
 // ganz ohne JavaScript. Das „+“ dreht sich beim Öffnen zum „×“.
 export function Faq({ t }: FaqProps) {
   return (
-    <Section
-      id="fragen"
-      surface="cream"
-      kicker={t.kicker}
-      title={t.title}
-      divider
-    >
-      <div className="border-t border-ink/15">
+    <Section id="fragen" kicker={t.kicker} title={t.title}>
+      <div className="border-t border-cream/15">
         {t.items.map((item) => (
-          <details key={item.question} className="group border-b border-ink/15">
+          <details
+            key={item.question}
+            className="group border-b border-cream/15"
+          >
             <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-6 py-4 font-semibold [&::-webkit-details-marker]:hidden">
               {item.question}
               <span
@@ -29,7 +26,7 @@ export function Faq({ t }: FaqProps) {
                 +
               </span>
             </summary>
-            <p className="max-w-text pr-10 pb-5 text-ink/80">{item.answer}</p>
+            <p className="max-w-text pr-10 pb-5 text-cream/75">{item.answer}</p>
           </details>
         ))}
       </div>

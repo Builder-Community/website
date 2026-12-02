@@ -2,18 +2,19 @@ import type { Dictionary } from "@/content/types";
 import { Section } from "./Section";
 
 // Die Projekt-Beispiele als Sticker, wie auf einem Laptop: leicht und
-// unterschiedlich gedreht, abwechselnd gefüllt und umrandet, alles in Navy.
+// unterschiedlich gedreht, abwechselnd umrandet und in Hellblau oder Creme gefüllt.
 // Alle haben einen Rand, damit gefüllte und umrandete gleich groß sind.
 const stickers = [
-  "-rotate-2 border-navy bg-navy text-cream",
-  "rotate-1 border-navy text-navy",
-  "-rotate-1 border-navy bg-navy text-cream",
-  "rotate-2 border-navy text-navy",
+  "-rotate-2 border-cream/50",
+  "rotate-1 border-sky bg-sky text-navy",
+  "-rotate-1 border-cream/50",
+  "rotate-2 border-cream bg-cream text-navy",
 ];
 
 // Das letzte Beispiel („etwas, das noch keinen Namen hat“) ist gestrichelt,
 // wie ein Platzhalter für die eigene Idee.
-const placeholderSticker = "rotate-1 border-dashed border-navy/40";
+const placeholderSticker =
+  "rotate-1 border-dashed border-cream/40 text-cream/80";
 
 type AboutProps = {
   t: Dictionary["about"];
@@ -23,13 +24,8 @@ type AboutProps = {
 export function About({ t }: AboutProps) {
   const lastIndex = t.examples.length - 1;
   return (
-    <Section
-      id="worum-es-geht"
-      surface="cream"
-      kicker={t.kicker}
-      title={t.title}
-    >
-      <p className="max-w-text text-lead">{t.text}</p>
+    <Section id="worum-es-geht" kicker={t.kicker} title={t.title}>
+      <p className="max-w-text text-lead text-cream/85">{t.text}</p>
       <p className="mt-10 font-semibold">{t.examplesLabel}</p>
       <ul className="mt-4 flex flex-wrap gap-2.5">
         {t.examples.map((example, index) => (

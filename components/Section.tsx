@@ -1,21 +1,12 @@
 import type { ReactNode } from "react";
 import { Container } from "./Container";
 
-// Die Seite ist gebaut wie ein Buch mit dunklem Einband: Navy oben (Hero) und
-// unten (Zitat, Kontakt, Fußzeile), dazwischen durchgehend Creme. Hellblau ist
-// keine Fläche mehr, nur noch Farbe für Links und Fokus auf Navy.
-const surfaces = {
-  navy: "surface-navy",
-  cream: "surface-cream",
-} as const;
-
 type KickerProps = {
   children: ReactNode;
 };
 
 // Kleine Zeile in Versalien über einer Überschrift, mit einem kurzen orangen
-// Strich davor. Der Strich ist reine Grafik: Orange auf Creme wäre als Schrift
-// zu schwach (3:1), als Linie ist es in Ordnung.
+// Strich davor. Der Strich ist reine Grafik und ein wiederkehrendes Erkennungszeichen.
 export function Kicker({ children }: KickerProps) {
   return (
     <p className="flex items-center gap-3 text-kicker font-semibold uppercase">
@@ -28,36 +19,32 @@ export function Kicker({ children }: KickerProps) {
 type SectionProps = {
   // Anker in der Adresse (z. B. #ablauf) und Grundlage für die ID der Überschrift
   id: string;
-  surface: keyof typeof surfaces;
   kicker: string;
   title: string;
-  // Feine Linie oben, wenn der Abschnitt vorher dieselbe Fläche hat
+  // Feine Linie oben als Grenze zum Abschnitt davor. Nur direkt nach dem
+  // hellblauen Zitat entfällt sie, dort ist die Farbe selbst die Grenze.
   divider?: boolean;
   children: ReactNode;
 };
 
-// Grundgerüst der Abschnitte: Fläche, Abstände und Überschrift sind überall gleich.
-// Auf dem Handy steht die Überschrift über dem Inhalt. Ab Tablet steht sie links
-// und der Inhalt rechts, wie in einem Magazin.
-// Abstände: oben und unten je 56px (Desktop 80px). Zwischen zwei Abschnitten
-// liegen so rund 110px (Desktop 160px), mit der feinen Linie genau in der Mitte.
+// Grundgerüst der Abschnitte. Navy ist die Grundfarbe der Marke, wie im Hero, im
+// Teaser und auf Instagram, und bleibt über die ganze Seite gleich. Nach „Don't
+// make me think“ (Steve Krug) braucht jeder Bereich eine klare Grenze und eine
+// klare Überschrift: Das leisten die feine Linie und die immer gleiche Kopfzeile.
+// Auf dem Handy steht die Überschrift über dem Inhalt, ab Tablet links daneben.
+// Abstände: oben und unten je 56px (Desktop 80px), mit der Linie in der Mitte.
 export function Section({
   id,
-  surface,
   kicker,
   title,
-  divider = false,
+  divider = true,
   children,
 }: SectionProps) {
   return (
-    <section
-      id={id}
-      aria-labelledby={`${id}-titel`}
-      className={surfaces[surface]}
-    >
+    <section id={id} aria-labelledby={`${id}-titel`} className="surface-navy">
       <Container
         className={`grid reveal gap-8 py-14 md:grid-cols-12 md:gap-x-10 md:py-20 ${
-          divider ? "border-t border-current/15" : ""
+          divider ? "border-t border-cream/15" : ""
         }`}
       >
         <header className="md:col-span-5">

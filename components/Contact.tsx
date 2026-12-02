@@ -14,13 +14,8 @@ export function Contact({ t, email }: ContactProps) {
     `mailto:${email}?subject=${encodeURIComponent(subject)}`;
 
   return (
-    <Section
-      id="kontakt"
-      surface="navy"
-      kicker={t.kicker}
-      title={t.title}
-      divider
-    >
+    // Direkt nach dem hellblauen Zitat: Die Farbe ist dort die Grenze, keine Linie nötig.
+    <Section id="kontakt" kicker={t.kicker} title={t.title} divider={false}>
       <p className="max-w-text text-lead text-cream/85">{t.text}</p>
       <a
         href={mailto(t.questionSubject)}

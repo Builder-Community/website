@@ -9,17 +9,11 @@ type WhyProps = {
 // in der Überschriftenschrift, wie die Einleitung eines Magazinartikels.
 export function Why({ t }: WhyProps) {
   return (
-    <Section
-      id="warum"
-      surface="cream"
-      kicker={t.kicker}
-      title={t.title}
-      divider
-    >
+    <Section id="warum" kicker={t.kicker} title={t.title}>
       <p className="font-display text-quote font-medium text-pretty">
         {t.intro}
       </p>
-      <div className="mt-8 max-w-text space-y-5 text-lead">
+      <div className="mt-8 max-w-text space-y-5 text-lead text-cream/85">
         {t.paragraphs.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>
         ))}
