@@ -3,6 +3,33 @@
 Was wir festgelegt haben und wo wir bewusst vom [Brief](BRIEF.md) abweichen, jeweils mit Begründung.
 Neueste Einträge oben.
 
+## 2026-12-02 · Design-Überarbeitung und alle Abschnitte der Startseite
+
+- **Reihenfolge:** Hero → Worum es geht → So läuft ein Samstag → Warum jetzt? → Zitat → Fragen & Antworten →
+  Erstes bzw. nächstes Treffen → Kontakt → Fußzeile. Die Flächen wechseln: Navy, Creme, Creme, Navy, Hellblau,
+  Creme, Navy. Die Farbwechsel gliedern die Seite, ohne Karten und Schatten.
+- **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`). Über
+  jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich (Grafik, deshalb auch auf Creme
+  erlaubt). Große Ziffern 01/02/03 im Ablauf, feine Linien als Struktur.
+- **Handgemachte Momente:** Die Projekt-Beispiele sind leicht gedrehte Sticker in Navy und Hellblau; „etwas, das
+  noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter.
+- **„Warum jetzt?“** (Text von Johannes, sprachlich geschliffen) steht als Abschnitt auf der Startseite statt auf
+  einer eigenen Seite, direkt vor dem Thoreau-Zitat, das denselben Gedanken aufgreift. Die meisten kommen übers
+  Handy und scrollen lieber, als Unterseiten zu öffnen; ein Menü braucht es so weiterhin nicht.
+- **Zitat** mit deutschen Anführungszeichen, das öffnende hängt in den Rand. Ein großes dekoratives „ oben links
+  las sich wie zwei Kommas.
+- **Treffen-Finale:** Datum groß in Orange wie im Teaser, darunter Wochentag, Beginn, Ort und „Danach jeden
+  Samstag“. Der Button ist dort creme, damit es höchstens zwei orange Momente pro Bildschirm gibt.
+- **Kontakt:** Die E-Mail-Adresse selbst ist der große Link (Betreff vorausgefüllt), darunter „Side Project
+  Saturday in deiner Stadt starten“. Statt zwei Buttons, weil man die Adresse so auch sieht und abschreiben kann.
+- **Fragen & Antworten neu:** zusätzlich „Wo genau findet es statt?“ (Ort folgt, zuerst in WhatsApp und auf
+  Instagram) und „Ich kenne dort niemanden. Ist das komisch?“; „Wie lange geht ein Treffen?“ ersetzt „Muss ich die
+  ganze Zeit bleiben?“. Die Antwort zum Ort muss angepasst werden, sobald er feststeht.
+- **Einblenden** nur mit CSS-Scroll-Animationen, ohne JavaScript. Browser ohne Unterstützung und „Bewegung
+  reduzieren“ zeigen alles sofort.
+- **Pfeil-Links:** Der Pfeil hängt mit geschütztem Leerzeichen am letzten Wort, damit er bei Umbrüchen nicht allein
+  am rechten Rand steht.
+
 ## 2026-12-02 · „Ort folgt in Kürze“ statt „München Innenstadt“, Sprachumschalter vorerst aus
 
 - Im Hero steht bei „Wo“ jetzt „München“ und darunter etwas zurückgenommen „Ort folgt in Kürze“. Mit „Innenstadt“

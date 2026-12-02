@@ -169,6 +169,10 @@ Farbverläufe, Glow, Glas-Effekte · Raster aus Feature-Karten mit Icons · Stoc
 
 Die Texte sind Entwürfe von Johannes und Claude. Sie stehen in `content/de.ts` und dürfen sprachlich geschliffen, aber inhaltlich nicht verändert werden.
 
+**Stand 02.12.2026:** Die endgültigen Texte und die Reihenfolge der Abschnitte stehen in `content/de.ts`; dazu
+gehören der Abschnitt „Warum jetzt?“ (Text von Johannes) und neue Fragen & Antworten. Was sich gegenüber den
+Entwürfen unten geändert hat, steht im Entscheidungslog (Eintrag „Design-Überarbeitung“).
+
 ### Zustand `teaser`
 
 Seit dem 02.12.2026 nicht mehr live; bleibt im Code, z. B. für spätere Städte. Ein einziger Bildschirm, Navy, alles zentriert:
