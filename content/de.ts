@@ -16,7 +16,7 @@ export const de: Dictionary = {
   },
   hero: {
     kicker: "Side Project Saturday",
-    // Name der Community wie in der Domain munich.builder.community: englisch,
+    // Name der Community: englisch wie der Instagram-Account @munich.builders,
     // passend zu „builder.community“ und „Side Project Saturday“
     title: "Munich Builder Community",
     lead: "Einmal pro Woche treffen wir uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.",

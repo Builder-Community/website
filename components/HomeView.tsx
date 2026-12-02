@@ -5,7 +5,7 @@ import type { Dictionary } from "@/content/types";
 import {
   formatMeetupDay,
   formatShortDate,
-  formatTimeRange,
+  formatStartTime,
   type Locale,
 } from "@/lib/format";
 import { type CampaignState, localDateTime, type Meetup } from "@/lib/state";
@@ -51,7 +51,7 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
       <main id="inhalt">
         <Hero
           t={t.hero}
-          time={formatTimeRange(campaign.weekly, locale)}
+          time={formatStartTime(campaign.weekly.start, locale)}
           meetup={{
             label: meetup.isFirst ? t.hero.firstMeetup : t.hero.nextMeetup,
             day: formatMeetupDay(meetup.date, locale),
@@ -83,6 +83,8 @@ export function homeMetadata(
   }
   return {
     title: t.meta.title,
-    description: t.meta.description(formatTimeRange(campaign.weekly, locale)),
+    description: t.meta.description(
+      formatStartTime(campaign.weekly.start, locale),
+    ),
   };
 }

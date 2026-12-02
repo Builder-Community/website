@@ -3,7 +3,7 @@ import {
   formatDayMonth,
   formatMeetupDay,
   formatShortDate,
-  formatTimeRange,
+  formatStartTime,
   NBSP,
   SHY,
 } from "./format";
@@ -56,17 +56,17 @@ describe("formatShortDate und formatDayMonth", () => {
   });
 });
 
-describe("formatTimeRange", () => {
+describe("formatStartTime", () => {
   test.each([
-    [{ start: "09:00", end: "12:00" }, "de", "9–12_Uhr"],
-    [{ start: "09:30", end: "12:00" }, "de", "9:30–12_Uhr"],
-    [{ start: "09:00", end: "12:00" }, "en", "9_am–12_pm"],
-    [{ start: "10:00", end: "13:30" }, "en", "10_am–1:30_pm"],
-  ] as const)("%o auf %s → %s", (range, locale, expected) => {
-    expect(formatTimeRange(range, locale)).toBe(nbsp(expected));
+    ["11:00", "de", "ab_11_Uhr"],
+    ["09:30", "de", "ab_9:30_Uhr"],
+    ["11:00", "en", "from_11_am"],
+    ["13:30", "en", "from_1:30_pm"],
+  ] as const)("%s auf %s → %s", (start, locale, expected) => {
+    expect(formatStartTime(start, locale)).toBe(nbsp(expected));
   });
 
   test("lehnt falsche Formate ab", () => {
-    expect(() => formatTimeRange({ start: "9", end: "12:00" }, "de")).toThrow();
+    expect(() => formatStartTime("11", "de")).toThrow();
   });
 });

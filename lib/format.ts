@@ -1,6 +1,6 @@
 // Datums- und Zeitangaben für Menschen, immer in deutscher Zeit (Europe/Berlin).
-// Beispiele: „Sa, 28. November“ · „08.11.“ · „15. November“ · „9–12 Uhr“
-//            „Sat, 28 November“ · „8 Nov“  · „15 November“  · „9 am–12 pm“
+// Beispiele: „Sa, 28. November“ · „08.11.“ · „15. November“ · „ab 11 Uhr“
+//            „Sat, 28 November“ · „8 Nov“  · „15 November“  · „from 11 am“
 
 export type Locale = "de" | "en";
 
@@ -58,18 +58,13 @@ export function formatDayMonth(instant: string, locale: Locale): string {
   return locale === "de" ? `${day}.${NBSP}${month}` : `${day}${NBSP}${month}`;
 }
 
-type TimeRange = { start: string; end: string };
-
-// { start: "09:00", end: "12:00" } → „9–12 Uhr“ (de) bzw. „9 am–12 pm“ (en)
-export function formatTimeRange(
-  { start, end }: TimeRange,
-  locale: Locale,
-): string {
-  const [from, to] = [parseTime(start), parseTime(end)];
-  if (locale === "de") {
-    return `${germanTime(from)}–${germanTime(to)}${NBSP}Uhr`;
-  }
-  return `${englishTime(from)}–${englishTime(to)}`;
+// Beginn "11:00" → „ab 11 Uhr“ (de) bzw. „from 11 am“ (en).
+// Nur der Beginn, weil die Dauer der Treffen offen ist.
+export function formatStartTime(start: string, locale: Locale): string {
+  const time = parseTime(start);
+  return locale === "de"
+    ? `ab${NBSP}${germanTime(time)}${NBSP}Uhr`
+    : `from${NBSP}${englishTime(time)}`;
 }
 
 // Nur eindeutige Zeitpunkte mit Zeitzone erlauben, z. B. "2026-11-08T18:00:00+01:00".

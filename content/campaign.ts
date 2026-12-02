@@ -13,9 +13,9 @@ import type { CampaignConfig } from "@/lib/state";
 // Tipp: Umschaltzeitpunkte 10 Minuten vor den Instagram-Post legen. Die Seite
 // wird höchstens alle 5 Minuten neu erzeugt und ist dann sicher umgestellt.
 
-// Launch der Website mit dem Ankündigungsvideo am 01.01. um 12 Uhr.
-// Die Seite schaltet 10 Minuten vorher um.
-const launchTime = "2027-01-01T11:50:00+01:00";
+// Seit dem 02.12.2026 ist die volle Seite sichtbar, ohne Teaser bis zum 01.01.
+// Am 01.01. kommt das Video, das die Idee erklärt; die Seite schaltet dafür nicht um.
+const launchTime = "2026-12-02T10:00:00+01:00";
 
 export const campaign = {
   timeZone: "Europe/Berlin",
@@ -27,15 +27,18 @@ export const campaign = {
   // Ab hier volle Seite statt Teaser
   launchAt: launchTime,
 
-  // Ab hier ist der Ort sichtbar. launchTime = gleich zum Launch, ohne eigenen
-  // Ort-Drop. Für einen späteren Ort-Drop hier einen eigenen Zeitpunkt eintragen.
+  // Ab hier ist der Ort sichtbar. launchTime = sobald er in content/venue.ts
+  // eingetragen ist; bis dahin steht dort „Ort folgt in Kürze“.
   venueRevealAt: launchTime,
 
   // Erstes Treffen (fest)
   firstMeetup: "2027-01-16",
 
-  // Jeden Samstag (6) von 10 bis 13 Uhr. Wochentage: 0 = Sonntag … 6 = Samstag
-  weekly: { weekday: 6, start: "10:00", end: "13:00" },
+  // Jeden Samstag (6) ab 11 Uhr. Wochentage: 0 = Sonntag … 6 = Samstag
+  // Auf der Seite steht nur der Beginn („ab 11 Uhr“), weil die Dauer offen ist.
+  // Das Ende braucht die Seite trotzdem: für Kalendereinträge und um nach dem
+  // Treffen auf den nächsten Samstag umzuschalten.
+  weekly: { weekday: 6, start: "11:00", end: "12:30" },
 
   // Samstage, an denen kein Treffen stattfindet, z. B. ["2027-03-27"].
   // Weihnachten und Neujahr liegen vor dem ersten Treffen (Issue #3).
