@@ -3,6 +3,7 @@ import { campaign } from "@/content/campaign";
 import { links } from "@/content/links";
 import type { Dictionary } from "@/content/types";
 import {
+  formatDateTile,
   formatMeetupDay,
   formatShortDate,
   formatStartTime,
@@ -70,7 +71,9 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
           time={time}
           meetup={{
             label: meetupLabel,
-            day: formatMeetupDay(meetup.date, locale),
+            dateTime: meetup.date,
+            fullDate: formatMeetupDay(meetup.date, locale),
+            ...formatDateTile(meetup.date, locale),
           }}
           whatsappUrl={links.whatsapp}
           instagramUrl={links.instagram}

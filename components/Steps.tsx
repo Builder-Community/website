@@ -7,31 +7,40 @@ type StepsProps = {
   time: string;
 };
 
-// So läuft ein Samstag: drei Schritte mit großen Ziffern, getrennt durch feine Linien.
-// Die Ziffern sind orange: Auf Navy ist das ab 24px erlaubt (4,3:1), und sie
-// bringen Farbe in den Abschnitt.
+// So läuft ein Samstag, als Zeitlinie: drei Stationen eines Vormittags, verbunden
+// durch eine Linie. Was nacheinander passiert, sieht man so sofort als Abfolge.
+// Die Kreise sind orange mit Navy-Ziffer: als große, fette Schrift gut lesbar.
 export function Steps({ t, time }: StepsProps) {
   const steps = [
     { title: t.arrive.title, text: t.arrive.text(time) },
     { title: t.talk.title, text: t.talk.text },
     { title: t.build.title, text: t.build.text },
   ];
+  const lastIndex = steps.length - 1;
+
   return (
     <Section id="ablauf" kicker={t.kicker} title={t.title}>
-      <ol className="grid gap-10">
+      <ol>
         {steps.map((step, index) => (
           <li
             key={step.title}
-            className="grid grid-cols-[4.5rem_1fr] gap-x-4 border-t border-cream/15 pt-6 md:grid-cols-[6rem_1fr]"
+            className="relative grid grid-cols-[2.75rem_1fr] gap-x-5 pb-10 last:pb-0"
           >
+            {/* Die Linie zur nächsten Station */}
+            {index < lastIndex && (
+              <span
+                aria-hidden="true"
+                className="absolute top-12 bottom-1 left-[1.375rem] w-0.5 -translate-x-1/2 bg-cream/20"
+              />
+            )}
             {/* Die Ziffer ist Gestaltung; die Reihenfolge kennt die Liste (ol) selbst */}
             <span
               aria-hidden="true"
-              className="font-display text-step font-extrabold text-orange"
+              className="flex size-11 items-center justify-center rounded-full bg-orange font-display text-xl font-extrabold text-navy"
             >
-              {String(index + 1).padStart(2, "0")}
+              {index + 1}
             </span>
-            <div>
+            <div className="pt-2">
               <h3 className="font-display text-[1.375rem] leading-tight font-bold">
                 {step.title}
               </h3>

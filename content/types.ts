@@ -19,19 +19,23 @@ export type Dictionary = {
     kicker: string;
     title: string;
     lead: string;
-    whereLabel: string;
-    // „Wo“ in zwei Zeilen: Stadt, darunter der Hinweis, dass der Ort noch folgt
+    // Ort auf der Einladungskarte: Stadt und der Hinweis, dass der Ort noch folgt
     city: string;
     venuePending: string;
     firstMeetup: string;
     nextMeetup: string;
     cta: string;
+    // Kleine Zeile unter dem Button, gegen die häufigsten Zweifel
+    free: string;
     instagram: string;
   };
   about: {
     kicker: string;
     title: string;
+    // Fett gesetzter erster Satz des Absatzes
+    lead: string;
     text: string;
+    // Bildunterschrift unter dem Laptop mit den Stickern
     examplesLabel: string;
     // Das letzte Beispiel erscheint gestrichelt, wie ein Platzhalter
     examples: string[];

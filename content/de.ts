@@ -22,7 +22,6 @@ export const de: Dictionary = {
     // Bewusst ohne Rhythmus („einmal pro Woche“): Wie oft es nach dem ersten
     // Treffen weitergeht, ist noch offen.
     lead: "Wir treffen uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.",
-    whereLabel: "Wo",
     city: "München",
     // Bewusst kein Stadtteil: Solange der Ort nicht feststeht, soll niemand
     // nach einem bestimmten Café suchen.
@@ -30,13 +29,16 @@ export const de: Dictionary = {
     firstMeetup: "Erstes Treffen",
     nextMeetup: "Nächstes Treffen",
     cta: "WhatsApp-Community beitreten",
+    free: "Kostenlos · ohne Anmeldung",
     instagram: "Instagram ansehen",
   },
   about: {
     kicker: "Worum es geht",
-    title: "Gemeinsam sind wir stärker.",
+    // Johannes' Satz aus dem Teaser: beantwortet sofort „Ist das was für mich?“
+    title: "Für alle, die eine Idee zum Leben erwecken wollen.",
+    lead: "Gemeinsam sind wir stärker.",
     text: "Wir bauen an Dingen, die uns begeistern, und schaffen damit einen Mehrwert für unsere Zukunft und die Gemeinschaft. Dafür musst du nichts mit Code am Hut haben. Du brauchst nur den inneren Antrieb, eine Idee zum Leben zu erwecken – das Umfeld, das dich dabei unterstützt, findest du hier. Denn der Austausch ist das, was Ideen wirklich weiterbringt.",
-    examplesLabel: "Woran hier gebaut wird, zum Beispiel:",
+    examplesLabel: "Woran hier gebaut wird, zum Beispiel",
     examples: [
       "App",
       "Run Club",

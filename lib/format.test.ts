@@ -1,5 +1,6 @@
 import { describe, expect, test } from "vitest";
 import {
+  formatDateTile,
   formatDayMonth,
   formatMeetupDay,
   formatShortDate,
@@ -34,6 +35,20 @@ describe("formatMeetupDay", () => {
   test("lehnt falsche Formate ab, statt still Unsinn anzuzeigen", () => {
     expect(() => formatMeetupDay("28.11.2026", "de")).toThrow();
     expect(() => formatMeetupDay("2026-13-45", "de")).toThrow();
+  });
+});
+
+describe("formatDateTile (Kalenderblatt)", () => {
+  test.each([
+    ["2027-01-16", "de", { month: "JAN", day: "16", weekday: "Samstag" }],
+    ["2027-03-27", "de", { month: "MÄRZ", day: "27", weekday: "Samstag" }],
+    ["2027-01-16", "en", { month: "JAN", day: "16", weekday: "Saturday" }],
+  ] as const)("%s auf %s → %o", (date, locale, expected) => {
+    expect(formatDateTile(date, locale)).toEqual(expected);
+  });
+
+  test("lehnt falsche Formate ab", () => {
+    expect(() => formatDateTile("16.01.2027", "de")).toThrow();
   });
 });
 
