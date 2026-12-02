@@ -8,6 +8,7 @@
 - Johannes lernt den Stack: Entscheidungen knapp erklären, lesbaren Code ohne Magie schreiben.
 - Sprache: Kommunikation, Commits, Pull Requests und Code-Kommentare auf Deutsch; Bezeichner im Code auf Englisch.
 - Texte, Termine, Ort und Links gehören nach `content/`, nie hart in Komponenten.
+- Keine Gedankenstriche (– oder —) in Texten der Website, auch nicht in Übersetzungen: Sie wirken wie KI-Text. Stattdessen Punkt, Doppelpunkt, Komma oder „und“. Texte von Johannes nur an der Stelle ändern, die er kritisiert.
 - Farben, Schriften und Radius nur über die Tokens in `app/globals.css`.
 - Mobile first: jede Änderung zuerst bei 360–430 px Breite prüfen.
 - Vor jedem Commit `npm run check` ausführen.

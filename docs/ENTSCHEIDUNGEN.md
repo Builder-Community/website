@@ -26,20 +26,23 @@ wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“
   Kontakt → Fußzeile. Das Zitat ist der Schlussgedanke nach den Fragen.
 - **Navy als durchgehende Grundfarbe,** wie im Hero, im Teaser und auf Instagram: Wer vom Post kommt, erkennt die
   Marke sofort. Die Abschnitte trennen feine Linien (Steve Krug: klar abgegrenzte Bereiche mit klarer Überschrift).
-  Das einzige farbige Band ist das Zitat auf Hellblau; Hellblau und Navy sind beide kühle Töne und passen
-  zusammen. Verworfen: Creme als Hauptfläche mit dunkelgrauer Schrift (wirkte flach und drehte den Markenlook um)
-  und mehrere bunte Wechsel (Hellblau neben warmem Creme biss sich).
+  Kein farbiges Band. Verworfen: Creme als Hauptfläche mit dunkelgrauer Schrift (wirkte flach und drehte den
+  Markenlook um), mehrere bunte Wechsel (Hellblau neben warmem Creme biss sich) und das Zitat auf Hellblau (fiel
+  aus der Reihe).
 - **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`, auch
   beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich. Abstände ca.
   110px zwischen Abschnitten auf dem Handy, 160px auf dem Desktop.
 - **Sticker:** verschiedene Farben (Creme, Hellblau, einmal Orange mit großer fetter Schrift), Formen und
-  Drehungen; „etwas, das noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter für die eigene Idee.
+  Drehungen. „Dein Projekt“ ist gestrichelt: der freie Platz auf dem Laptop. Keine sichtbare Bildunterschrift, der
+  Laptop spricht für sich; für Screenreader heißt die Liste „Beispiele für Projekte“.
 - **„Warum jetzt?“** (Text von Johannes) steht als Abschnitt auf der Startseite statt auf einer eigenen Seite. Die
   Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort: „Wo andere
   Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“ Die Absätze danach sind
   Johannes' Text.
-- **Zitat** mit deutschen Anführungszeichen, das öffnende hängt in den Rand. Ein großes dekoratives „ oben links
-  las sich wie zwei Kommas.
+- **Zitat** auf Navy wie alles andere, hervorgehoben durch große Schrift und orange Anführungszeichen. Das öffnende
+  hängt in den Rand. Ein großes dekoratives „ oben links las sich wie zwei Kommas.
+- **Keine Gedankenstriche** (– und —) in den Texten der Website: Sie wirken wie KI-Text. Stattdessen Punkt,
+  Doppelpunkt, Komma oder „und“. Gilt auch für neue Texte und Übersetzungen (siehe CLAUDE.md).
 - **Kontakt:** Die E-Mail-Adresse selbst ist der große Link (Betreff vorausgefüllt), darunter „Side Project
   Saturday in deiner Stadt starten“. Statt zwei Buttons, weil man die Adresse so auch sieht und abschreiben kann.
 - **Fragen & Antworten neu:** zusätzlich „Wo genau findet es statt?“ (Ort folgt, zuerst in WhatsApp und auf
