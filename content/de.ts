@@ -70,7 +70,7 @@ export const de: Dictionary = {
     kicker: "Hintergrund",
     title: "Warum jetzt?",
     intro:
-      "Die Munich Builder Community ist aus einer Überzeugung entstanden: Wo andere Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.",
+      "Die Munich Builder Community ist aus einer Überzeugung entstanden: In jedem Rückgang steckt auch Raum zum Gestalten. Es braucht nur den Mut, anzufangen.",
     paragraphs: [
       "Was können wir jetzt beitragen, um München, Deutschland, Europa und die Welt ein Stück besser zu machen? Wir glauben: Es braucht umso mehr Menschen, die ihre Träume verwirklichen. Denn wenn dir etwas wirklich wichtig ist, setzt du Energie frei, die sonst vielleicht nie ihr volles Potenzial entfalten würde. Genau daraus entstehen die Erfolge, die Deutschland jetzt braucht.",
       "Ob Schauspielerin, Astronaut, Gründerin oder etwas ganz anderes: Jetzt ist die beste Zeit, unsere Träume gemeinsam voranzubringen und die Welt auf unsere eigene Art ein kleines bisschen besser zu machen.",
@@ -90,22 +90,9 @@ export const de: Dictionary = {
   faq: {
     kicker: "Fragen & Antworten",
     title: "Gut zu wissen",
+    // Nur Fragen, die die Seite nicht schon beantwortet, die wichtigsten zuerst.
+    // Ort, Preis und Anmeldung stehen bereits auf der Einladungskarte oben.
     items: [
-      {
-        question: "Muss ich mich anmelden?",
-        answer:
-          "Nein, komm einfach vorbei. In der WhatsApp-Community erfährst du, wenn sich etwas ändert.",
-      },
-      {
-        question: "Was kostet das?",
-        answer: "Nichts. Nur deinen Kaffee zahlst du selbst.",
-      },
-      {
-        // Sobald der Ort feststeht, hier und bei hero.venuePending anpassen.
-        question: "Wo genau findet es statt?",
-        answer:
-          "In einem Café in München. Den genauen Ort geben wir bald bekannt, zuerst in der WhatsApp-Community und auf Instagram.",
-      },
       {
         question: "Brauche ich schon ein Projekt?",
         answer:
@@ -122,6 +109,11 @@ export const de: Dictionary = {
           "Überhaupt nicht, beim ersten Mal geht es fast allen so. Am Anfang erzählt jede Person kurz, woran sie gerade arbeitet. So kommt man schnell ins Gespräch.",
       },
       {
+        question: "Kostet das etwas? Muss ich mich anmelden?",
+        answer:
+          "Nein und nein. Komm einfach vorbei, nur deinen Kaffee zahlst du selbst. In der WhatsApp-Community erfährst du, wenn sich etwas ändert.",
+      },
+      {
         question: "Was soll ich mitbringen?",
         answer:
           "Offenheit für die Ideen anderer und Lust, dich inspirieren zu lassen. Wenn du an deinem Projekt arbeiten willst, nimm Laptop oder Notizbuch mit.",
@@ -134,10 +126,6 @@ export const de: Dictionary = {
       {
         question: "In welcher Sprache läuft das?",
         answer: "Deutsch und Englisch, je nachdem, wer am Tisch sitzt.",
-      },
-      {
-        question: "Kann ich Freunde mitbringen?",
-        answer: "Unbedingt.",
       },
     ],
   },
