@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { NBSP } from "@/lib/format";
 
 type ArrowLinkProps = {
   href: string;
@@ -8,16 +9,19 @@ type ArrowLinkProps = {
 
 // Ruhiger Zweitlink mit Pfeil, z. B. „Instagram ansehen →“.
 // Die Farbe kommt aus der Fläche (--link-color), die Höhe von 44px macht ihn gut antippbar.
+// Der Pfeil hängt mit einem geschützten Leerzeichen am letzten Wort: Bricht ein
+// langer Text um, wandert er mit in die zweite Zeile, statt allein am Rand zu stehen.
 export function ArrowLink({ href, children, className = "" }: ArrowLinkProps) {
   return (
     <a
       href={href}
-      className={`group inline-flex min-h-11 items-center gap-2 font-semibold text-(--link-color) underline-offset-4 hover:underline ${className}`}
+      className={`group inline-block min-h-11 py-2.5 font-semibold text-(--link-color) underline-offset-4 hover:underline ${className}`}
     >
-      <span>{children}</span>
+      {children}
+      {NBSP}
       <span
         aria-hidden="true"
-        className="transition-transform duration-150 ease-out group-hover:translate-x-0.5"
+        className="inline-block transition-transform duration-150 ease-out group-hover:translate-x-0.5"
       >
         →
       </span>

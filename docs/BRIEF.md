@@ -16,7 +16,7 @@
 
 ## 1. Worum es geht
 
-builder.community ist eine Community für Menschen, die eigene Projekte umsetzen. Los geht es in München mit **Side Project Saturday**: Jeden Samstag ab 11 Uhr trifft man sich in einem Café in München, trinkt Kaffee, erzählt von seinen Projekten und arbeitet, wer mag, gemeinsam weiter.
+builder.community ist eine Community für Menschen, die eigene Projekte umsetzen. Los geht es in München mit **Side Project Saturday**: Samstags ab 11 Uhr trifft man sich in einem Café in München, trinkt Kaffee, erzählt von seinen Projekten und arbeitet, wer mag, gemeinsam weiter. Erstes Treffen: Sa, 16.01.2027. Wie oft es danach weitergeht, ist noch offen (geplant: 2. und 4. Samstag im Monat) und wird auf der Seite bewusst noch nicht angekündigt.
 
 - Nicht nur Tech: Apps genauso wie Run Clubs, Podcasts, Vereine oder Kunstprojekte.
 - Kostenlos, ohne Anmeldung.
@@ -169,6 +169,10 @@ Farbverläufe, Glow, Glas-Effekte · Raster aus Feature-Karten mit Icons · Stoc
 
 Die Texte sind Entwürfe von Johannes und Claude. Sie stehen in `content/de.ts` und dürfen sprachlich geschliffen, aber inhaltlich nicht verändert werden.
 
+**Stand 02.12.2026:** Die endgültigen Texte und die Reihenfolge der Abschnitte stehen in `content/de.ts`; dazu
+gehören der Abschnitt „Warum jetzt?“ (Text von Johannes) und neue Fragen & Antworten. Was sich gegenüber den
+Entwürfen unten geändert hat, steht im Entscheidungslog (Eintrag „Design-Überarbeitung“).
+
 ### Zustand `teaser`
 
 Seit dem 02.12.2026 nicht mehr live; bleibt im Code, z. B. für spätere Städte. Ein einziger Bildschirm, Navy, alles zentriert:
@@ -190,8 +194,8 @@ Auf einem iPhone (390 × 844) muss ohne Scrollen sichtbar sein: Name, was es ist
 
 - Kleine Zeile darüber: Side Project Saturday
 - H1: Munich Builder Community
-- Lead: Einmal pro Woche treffen wir uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.
-- Fakten: Jeden Samstag · ab 11 Uhr · München, darunter zurückgenommen „Ort folgt in Kürze“, bis der Ort feststeht
+- Lead: Wir treffen uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.
+- Fakten: „Erstes Treffen: Sa, 16. Januar, ab 11 Uhr“ · „Wo: München“, darunter zurückgenommen „Ort folgt in Kürze“, bis der Ort feststeht
 - Termin-Hinweis je nach Zustand: „Erstes Treffen: Sa, 16. Januar" bzw. „Nächstes Treffen: Sa, 23. Januar"
 - Haupt-Button: WhatsApp-Community beitreten
 - Zweiter Link: Instagram ansehen →
@@ -259,7 +263,7 @@ Nach dem Hero erscheint eine schmale Leiste am unteren Rand: „Sa, 16.01. · ab
 Deutsch ist Standard (`/`), Englisch liegt unter `/en`. Beide Wörterbücher teilen sich einen TypeScript-Typ, damit fehlende Übersetzungen beim Build auffallen. `hreflang`-Links setzen, `lang`-Attribut pro Sprache, Datumsformat über `Intl.DateTimeFormat` mit Zeitzone `Europe/Berlin`. Impressum und Datenschutz gibt es nur auf Deutsch.
 
 - **Teaser** (nicht mehr live): Something is starting in Munich. · For everyone who wants to bring an idea to life. · 1 Jan · Follow on Instagram
-- **Hero:** Side Project Saturday · Munich Builder Community · Once a week, we meet up to make Munich, Germany and the world a little better with our own projects. · Every Saturday · from 11 am · Munich city centre · First meetup: Sat, 16 January / Next meetup: Sat, 23 January · Join the WhatsApp community · See Instagram →
+- **Hero:** Side Project Saturday · Munich Builder Community · We meet up to make Munich, Germany and the world a little better with our own projects. · First meetup: Sat, 16 January, from 11 am · Munich, location to be announced · Join the WhatsApp community · See Instagram →
 - **About:** Stronger together. · We build things we're excited about and create value for our future and our community. You don't need to know anything about code. All you need is the drive to bring an idea to life – you'll find the people who support you here. Because sharing ideas is what really moves them forward. · People build things like: App · Run club · Podcast · Startup · Art project · Club · Event series · something that doesn't have a name yet
 - **How a Saturday works:** 01 Arrive & grab a coffee: From 11 am. Order something and join the table. · 02 Talk about projects: Everyone shares briefly what they're working on. Questions, feedback, contacts. · 03 Keep building together: Stay and work on your own project next to people doing the same.
 - **Next meetup:** Saturday, 16 January 2027 · from 11 am · Location: to be announced · Follow us to find out first · Open route · Every Saturday after that · Add to calendar · Google Calendar
@@ -284,7 +288,7 @@ Deutsch ist Standard (`/`), Englisch liegt unter `/en`. Beide Wörterbücher tei
 - Hero mit `100svh` statt `100vh`, damit nichts springt, wenn die Browserleiste ein- und ausfährt.
 - Tippflächen mindestens 44 × 44 px, kein horizontales Scrollen, Test ab 360 px Breite.
 - Sichtbare Fokus-Ringe (sky), Skip-Link „Zum Inhalt springen", genau eine H1 pro Seite.
-- **Meta:** Titel „Side Project Saturday · Munich Builder Community", Beschreibung „Jeden Samstag ab 11 Uhr in München: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung." Im Teaser: „Munich Builder Community · 01.01." und „Etwas startet in München." Jeweils auch auf Englisch.
+- **Meta:** Titel „Side Project Saturday · Munich Builder Community", Beschreibung „Erstes Treffen: Sa, 16. Januar, ab 11 Uhr in München. Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung." Im Teaser: „Munich Builder Community · 01.01." und „Etwas startet in München." Jeweils auch auf Englisch.
 - **Link-Vorschau:** OG-Bild 1200 × 630 mit `next/og` im Branding (Navy, B, „Side Project Saturday · München · Samstags ab 11 Uhr"), im Teaser eine eigene Version mit „01.01.". Das OG-Bild muss mit dem Zustand wechseln.
 - **Kalender:** Route `/termin.ics` für das nächste Treffen (Zeiten in UTC, stabile UID, Ort sobald bekannt), dazu ein Google-Kalender-Link.
 - **Strukturierte Daten:** JSON-LD `Event` für das nächste Treffen, sobald der Ort bekannt ist (`isAccessibleForFree: true`, `eventAttendanceMode: OfflineEventAttendanceMode`).

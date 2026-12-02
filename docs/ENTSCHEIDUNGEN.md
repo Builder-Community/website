@@ -3,6 +3,63 @@
 Was wir festgelegt haben und wo wir bewusst vom [Brief](BRIEF.md) abweichen, jeweils mit Begründung.
 Neueste Einträge oben.
 
+## 2026-12-02 · Design-Überarbeitung und alle Abschnitte der Startseite
+
+Gedacht von der Frage aus: Was muss jemand, der vom Instagram-Video kommt, in welcher Reihenfolge verstehen, und
+wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“.)
+
+- **Hero als Einladung:** Event-Karte, wie man sie von Meetup oder Luma kennt (Konvention statt Erfindung):
+  Kalenderblatt „JAN 16“, „Erstes Treffen · Samstag, ab 11 Uhr · München, Ort folgt in Kürze · Kostenlos, ohne
+  Anmeldung“, darunter der WhatsApp-Button. Die Antworten auf die häufigsten Zweifel stehen direkt über dem Button.
+  Der Button liegt in voller Breite unter der Karte, sonst bräche er auf 360px um.
+- **„Für alle, die eine Idee zum Leben erwecken wollen.“ als Bild:** ein Laptopdeckel, beklebt mit den
+  Projekt-Beispielen und dem B-Sticker der Community (die Idee „wie Sticker auf einem Laptop“ stammt aus dem Brief).
+  Zeigt in einer Sekunde: Projekte aller Art. Die Überschrift ist Johannes' Teaser-Satz, „Gemeinsam sind wir
+  stärker.“ leitet seinen Text darunter ein.
+- **Ablauf als Zeitlinie:** drei orange Stationen, verbunden durch eine Linie. Was nacheinander passiert, sieht man
+  so sofort als Abfolge.
+- **Alles zielt auf das erste Treffen.** Kein „einmal pro Woche“, kein „jeden Samstag“: Wie oft es danach
+  weitergeht, ist offen (geplant: 2. und 4. Samstag im Monat, #16). Die Beschreibung für Suchmaschinen nennt
+  „Erstes Treffen: Sa, 16. Januar, ab 11 Uhr“. Das Treffen steht nur einmal auf der Seite, ohne eigenen Abschnitt
+  am Ende.
+- **Reihenfolge:** Hero → Worum es geht → So läuft ein Samstag → Warum jetzt? → Fragen & Antworten → Zitat →
+  Kontakt → Fußzeile. Das Zitat ist der Schlussgedanke nach den Fragen.
+- **Navy als durchgehende Grundfarbe,** wie im Hero, im Teaser und auf Instagram: Wer vom Post kommt, erkennt die
+  Marke sofort. Die Abschnitte trennen feine Linien (Steve Krug: klar abgegrenzte Bereiche mit klarer Überschrift).
+  Kein farbiges Band über die volle Breite. Verworfen: Creme als Hauptfläche mit dunkelgrauer Schrift (wirkte flach
+  und drehte den Markenlook um), mehrere bunte Wechsel (Hellblau neben warmem Creme biss sich) und das Zitat als
+  hellblaues Band über die ganze Breite (fiel aus der Reihe).
+- **Farbige Flächen nur als Gegenstände auf der Seite,** innerhalb der normalen Ränder: die Einladungskarte im
+  Hero, der Laptop und die hellblaue Zitat-Karte. So bleibt Navy die Fläche und alles andere liegt darauf.
+- **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`, auch
+  beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich. Abstände ca.
+  110px zwischen Abschnitten auf dem Handy, 160px auf dem Desktop.
+- **Sticker:** verschiedene Farben (Creme, Hellblau, einmal Orange mit großer fetter Schrift), Formen und
+  Drehungen. „Dein Projekt“ ist gestrichelt: der freie Platz auf dem Laptop. Keine sichtbare Bildunterschrift, der
+  Laptop spricht für sich; für Screenreader heißt die Liste „Beispiele für Projekte“.
+- **„Warum jetzt?“** (Text von Johannes) steht als Abschnitt auf der Startseite statt auf einer eigenen Seite. Die
+  Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort und ohne
+  Fingerzeig auf andere: „In jedem Rückgang steckt auch Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“
+  Verworfen: „Wo andere Stillstand sehen …“ („Stillstand“ zu hart, „wo andere“ zeigt mit dem Finger). Die Absätze
+  danach sind Johannes' Text.
+- **Zitat als hellblaue Karte** mit abgerundeten Ecken, bündig mit den Überschriften. Oben rechts klebt schräg der
+  B-Sticker, wie auf dem Laptop. Anführungszeichen in Navy (Orange wäre auf Hellblau zu schwach), das öffnende
+  hängt in den Rand. Auf dem Desktop ist die Schrift größer, damit das Zitat die breite Karte füllt.
+- **Keine Gedankenstriche** (– und —) in den Texten der Website: Sie wirken wie KI-Text. Stattdessen Punkt,
+  Doppelpunkt, Komma oder „und“. Gilt auch für neue Texte und Übersetzungen (siehe CLAUDE.md).
+- **Nicht gendern:** „Schauspieler, Astronaut, Gründer“ statt -in-Formen, „alle erzählen, woran sie arbeiten“
+  statt „jede Person“. Natürliche Sprache statt Konstruktionen.
+- **Kontakt:** Die E-Mail-Adresse selbst ist der große Link (Betreff vorausgefüllt), darunter „Side Project
+  Saturday in deiner Stadt starten“. Statt zwei Buttons, weil man die Adresse so auch sieht und abschreiben kann.
+- **Fragen & Antworten kurz gehalten (7 statt 10):** nur, was die Seite nicht schon beantwortet, die wichtigsten
+  zuerst. Raus: „Wo genau findet es statt?“ (steht auf der Einladungskarte) und „Kann ich Freunde mitbringen?“
+  (versteht sich von selbst). Kosten und Anmeldung sind eine Frage. Neu gegenüber dem Brief: „Ich kenne dort
+  niemanden. Ist das komisch?“; „Wie lange geht ein Treffen?“ ersetzt „Muss ich die ganze Zeit bleiben?“.
+- **Einblenden** nur mit CSS-Scroll-Animationen, ohne JavaScript. Browser ohne Unterstützung und „Bewegung
+  reduzieren“ zeigen alles sofort.
+- **Pfeil-Links:** Der Pfeil hängt mit geschütztem Leerzeichen am letzten Wort, damit er bei Umbrüchen nicht allein
+  am rechten Rand steht.
+
 ## 2026-12-02 · „Ort folgt in Kürze“ statt „München Innenstadt“, Sprachumschalter vorerst aus
 
 - Im Hero steht bei „Wo“ jetzt „München“ und darunter etwas zurückgenommen „Ort folgt in Kürze“. Mit „Innenstadt“

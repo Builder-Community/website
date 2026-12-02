@@ -33,6 +33,27 @@ export function formatMeetupDay(isoDate: string, locale: Locale): string {
     : `${weekday},${NBSP}${parts.day}${NBSP}${parts.month}`;
 }
 
+// Kalendertag "2027-01-16" → { month: "JAN", day: "16", weekday: "Samstag" }
+// für das Kalenderblatt auf der Einladungskarte (en: „JAN“, „16“, „Saturday“).
+export function formatDateTile(
+  isoDate: string,
+  locale: Locale,
+): { month: string; day: string; weekday: string } {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) {
+    throw new Error(`Datum muss im Format JJJJ-MM-TT sein: ${isoDate}`);
+  }
+  const parts = dateParts(`${isoDate}T12:00:00Z`, locale, {
+    weekday: "long",
+    day: "numeric",
+    month: "short",
+  });
+  return {
+    month: parts.month.replace(/\.$/, "").toUpperCase(), // „Jan.“ → „JAN“
+    day: parts.day,
+    weekday: parts.weekday,
+  };
+}
+
 // Zeitpunkt "2026-11-08T18:00:00+01:00" → „08.11.“ (de) bzw. „8 Nov“ (en)
 export function formatShortDate(instant: string, locale: Locale): string {
   if (locale === "de") {

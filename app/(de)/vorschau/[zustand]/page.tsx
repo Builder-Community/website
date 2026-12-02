@@ -21,13 +21,24 @@ export function generateStaticParams() {
   return states.map((zustand) => ({ zustand }));
 }
 
+// Das Treffen, das die Vorschau zeigt. „running“ zeigt das Treffen nach dem
+// ersten: Dafür tun wir so, als wäre heute der Sonntag nach dem ersten Treffen.
+function previewMeetup(zustand: PreviewState) {
+  return zustand === "running"
+    ? getNextMeetup(
+        new Date(`${addDays(campaign.firstMeetup, 1)}T12:00:00+01:00`),
+        campaign,
+      )
+    : { date: campaign.firstMeetup, isFirst: true };
+}
+
 export async function generateMetadata({
   params,
 }: PageProps<"/vorschau/[zustand]">): Promise<Metadata> {
   const { zustand } = await params;
   if (!isPreviewState(zustand)) return {};
   return {
-    ...homeMetadata(de, "de", zustand),
+    ...homeMetadata(de, "de", zustand, previewMeetup(zustand)),
     robots: { index: false, follow: false },
   };
 }
@@ -40,15 +51,12 @@ export default async function PreviewPage({
   const { zustand } = await params;
   if (!isPreviewState(zustand)) notFound();
 
-  // „running“ zeigt das Treffen nach dem ersten. Dafür tun wir so, als wäre
-  // heute der Sonntag nach dem ersten Treffen.
-  const meetup =
-    zustand === "running"
-      ? getNextMeetup(
-          new Date(`${addDays(campaign.firstMeetup, 1)}T12:00:00+01:00`),
-          campaign,
-        )
-      : { date: campaign.firstMeetup, isFirst: true };
-
-  return <HomeView t={de} locale="de" state={zustand} meetup={meetup} />;
+  return (
+    <HomeView
+      t={de}
+      locale="de"
+      state={zustand}
+      meetup={previewMeetup(zustand)}
+    />
+  );
 }
