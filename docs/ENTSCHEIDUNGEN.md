@@ -38,9 +38,10 @@ wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“
   Drehungen. „Dein Projekt“ ist gestrichelt: der freie Platz auf dem Laptop. Keine sichtbare Bildunterschrift, der
   Laptop spricht für sich; für Screenreader heißt die Liste „Beispiele für Projekte“.
 - **„Warum jetzt?“** (Text von Johannes) steht als Abschnitt auf der Startseite statt auf einer eigenen Seite. Die
-  Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort: „Wo andere
-  Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“ Die Absätze danach sind
-  Johannes' Text.
+  Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort und ohne
+  Fingerzeig auf andere: „In jedem Rückgang steckt auch Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“
+  Verworfen: „Wo andere Stillstand sehen …“ („Stillstand“ zu hart, „wo andere“ zeigt mit dem Finger). Die Absätze
+  danach sind Johannes' Text.
 - **Zitat als hellblaue Karte** mit abgerundeten Ecken, bündig mit den Überschriften. Oben rechts klebt schräg der
   B-Sticker, wie auf dem Laptop. Anführungszeichen in Navy (Orange wäre auf Hellblau zu schwach), das öffnende
   hängt in den Rand. Auf dem Desktop ist die Schrift größer, damit das Zitat die breite Karte füllt.
@@ -48,9 +49,10 @@ wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“
   Doppelpunkt, Komma oder „und“. Gilt auch für neue Texte und Übersetzungen (siehe CLAUDE.md).
 - **Kontakt:** Die E-Mail-Adresse selbst ist der große Link (Betreff vorausgefüllt), darunter „Side Project
   Saturday in deiner Stadt starten“. Statt zwei Buttons, weil man die Adresse so auch sieht und abschreiben kann.
-- **Fragen & Antworten neu:** zusätzlich „Wo genau findet es statt?“ (Ort folgt, zuerst in WhatsApp und auf
-  Instagram) und „Ich kenne dort niemanden. Ist das komisch?“; „Wie lange geht ein Treffen?“ ersetzt „Muss ich die
-  ganze Zeit bleiben?“. Die Antwort zum Ort muss angepasst werden, sobald er feststeht.
+- **Fragen & Antworten kurz gehalten (7 statt 10):** nur, was die Seite nicht schon beantwortet, die wichtigsten
+  zuerst. Raus: „Wo genau findet es statt?“ (steht auf der Einladungskarte) und „Kann ich Freunde mitbringen?“
+  (versteht sich von selbst). Kosten und Anmeldung sind eine Frage. Neu gegenüber dem Brief: „Ich kenne dort
+  niemanden. Ist das komisch?“; „Wie lange geht ein Treffen?“ ersetzt „Muss ich die ganze Zeit bleiben?“.
 - **Einblenden** nur mit CSS-Scroll-Animationen, ohne JavaScript. Browser ohne Unterstützung und „Bewegung
   reduzieren“ zeigen alles sofort.
 - **Pfeil-Links:** Der Pfeil hängt mit geschütztem Leerzeichen am letzten Wort, damit er bei Umbrüchen nicht allein
