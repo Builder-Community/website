@@ -5,10 +5,23 @@ Neueste Einträge oben.
 
 ## 2026-12-02 · Design-Überarbeitung und alle Abschnitte der Startseite
 
+Gedacht von der Frage aus: Was muss jemand, der vom Instagram-Video kommt, in welcher Reihenfolge verstehen, und
+wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“.)
+
+- **Hero als Einladung:** Event-Karte, wie man sie von Meetup oder Luma kennt (Konvention statt Erfindung):
+  Kalenderblatt „JAN 16“, „Erstes Treffen · Samstag, ab 11 Uhr · München, Ort folgt in Kürze · Kostenlos, ohne
+  Anmeldung“, darunter der WhatsApp-Button. Die Antworten auf die häufigsten Zweifel stehen direkt über dem Button.
+  Der Button liegt in voller Breite unter der Karte, sonst bräche er auf 360px um.
+- **„Für alle, die eine Idee zum Leben erwecken wollen.“ als Bild:** ein Laptopdeckel, beklebt mit den
+  Projekt-Beispielen und dem B-Sticker der Community (die Idee „wie Sticker auf einem Laptop“ stammt aus dem Brief).
+  Zeigt in einer Sekunde: Projekte aller Art. Die Überschrift ist Johannes' Teaser-Satz, „Gemeinsam sind wir
+  stärker.“ leitet seinen Text darunter ein.
+- **Ablauf als Zeitlinie:** drei orange Stationen, verbunden durch eine Linie. Was nacheinander passiert, sieht man
+  so sofort als Abfolge.
 - **Alles zielt auf das erste Treffen.** Kein „einmal pro Woche“, kein „jeden Samstag“: Wie oft es danach
-  weitergeht, ist offen (geplant: 2. und 4. Samstag im Monat). Im Hero heißt die erste Spalte „Erstes Treffen:
-  Sa, 16. Januar, ab 11 Uhr“, die Beschreibung für Suchmaschinen nennt dasselbe. Das Treffen steht nur einmal auf
-  der Seite, ohne eigenen Abschnitt am Ende.
+  weitergeht, ist offen (geplant: 2. und 4. Samstag im Monat, #16). Die Beschreibung für Suchmaschinen nennt
+  „Erstes Treffen: Sa, 16. Januar, ab 11 Uhr“. Das Treffen steht nur einmal auf der Seite, ohne eigenen Abschnitt
+  am Ende.
 - **Reihenfolge:** Hero → Worum es geht → So läuft ein Samstag → Warum jetzt? → Fragen & Antworten → Zitat →
   Kontakt → Fußzeile. Das Zitat ist der Schlussgedanke nach den Fragen.
 - **Navy als durchgehende Grundfarbe,** wie im Hero, im Teaser und auf Instagram: Wer vom Post kommt, erkennt die
@@ -17,11 +30,10 @@ Neueste Einträge oben.
   zusammen. Verworfen: Creme als Hauptfläche mit dunkelgrauer Schrift (wirkte flach und drehte den Markenlook um)
   und mehrere bunte Wechsel (Hellblau neben warmem Creme biss sich).
 - **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`, auch
-  beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich. Große Ziffern
-  01/02/03 im Ablauf in Orange (auf Navy ab 24px erlaubt). Abstände ca. 110px zwischen Abschnitten auf dem Handy,
-  160px auf dem Desktop.
-- **Handgemachte Momente:** Die Projekt-Beispiele sind leicht gedrehte Sticker, abwechselnd umrandet und in
-  Hellblau oder Creme gefüllt; „etwas, das noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter.
+  beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich. Abstände ca.
+  110px zwischen Abschnitten auf dem Handy, 160px auf dem Desktop.
+- **Sticker:** verschiedene Farben (Creme, Hellblau, einmal Orange mit großer fetter Schrift), Formen und
+  Drehungen; „etwas, das noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter für die eigene Idee.
 - **„Warum jetzt?“** (Text von Johannes) steht als Abschnitt auf der Startseite statt auf einer eigenen Seite. Die
   Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort: „Wo andere
   Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“ Die Absätze danach sind
