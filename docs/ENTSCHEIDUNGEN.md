@@ -11,15 +11,17 @@ Neueste Einträge oben.
   der Seite, ohne eigenen Abschnitt am Ende.
 - **Reihenfolge:** Hero → Worum es geht → So läuft ein Samstag → Warum jetzt? → Fragen & Antworten → Zitat →
   Kontakt → Fußzeile. Das Zitat ist der Schlussgedanke nach den Fragen.
-- **Farben wie ein Buch mit dunklem Einband:** Navy oben (Hero) und unten (Zitat, Kontakt, Fußzeile), dazwischen
-  durchgehend Creme, die Kapitel getrennt durch feine Linien. Nur zwei Farbwechsel statt sieben. Hellblau ist
-  keine Fläche mehr (es beißt sich als Fläche mit dem warmen Creme), sondern nur Farbe für Links auf Navy.
+- **Navy als durchgehende Grundfarbe,** wie im Hero, im Teaser und auf Instagram: Wer vom Post kommt, erkennt die
+  Marke sofort. Die Abschnitte trennen feine Linien (Steve Krug: klar abgegrenzte Bereiche mit klarer Überschrift).
+  Das einzige farbige Band ist das Zitat auf Hellblau; Hellblau und Navy sind beide kühle Töne und passen
+  zusammen. Verworfen: Creme als Hauptfläche mit dunkelgrauer Schrift (wirkte flach und drehte den Markenlook um)
+  und mehrere bunte Wechsel (Hellblau neben warmem Creme biss sich).
 - **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`, auch
-  beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich (Grafik, deshalb
-  auch auf Creme erlaubt). Große Ziffern 01/02/03 im Ablauf. Abstände ca. 110px zwischen Abschnitten auf dem Handy,
+  beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich. Große Ziffern
+  01/02/03 im Ablauf in Orange (auf Navy ab 24px erlaubt). Abstände ca. 110px zwischen Abschnitten auf dem Handy,
   160px auf dem Desktop.
-- **Handgemachte Momente:** Die Projekt-Beispiele sind leicht gedrehte Sticker, abwechselnd Navy gefüllt und
-  umrandet; „etwas, das noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter.
+- **Handgemachte Momente:** Die Projekt-Beispiele sind leicht gedrehte Sticker, abwechselnd umrandet und in
+  Hellblau oder Creme gefüllt; „etwas, das noch keinen Namen hat“ ist gestrichelt wie ein Platzhalter.
 - **„Warum jetzt?“** (Text von Johannes) steht als Abschnitt auf der Startseite statt auf einer eigenen Seite. Die
   Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort: „Wo andere
   Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“ Die Absätze danach sind
