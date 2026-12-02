@@ -26,9 +26,11 @@ wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“
   Kontakt → Fußzeile. Das Zitat ist der Schlussgedanke nach den Fragen.
 - **Navy als durchgehende Grundfarbe,** wie im Hero, im Teaser und auf Instagram: Wer vom Post kommt, erkennt die
   Marke sofort. Die Abschnitte trennen feine Linien (Steve Krug: klar abgegrenzte Bereiche mit klarer Überschrift).
-  Kein farbiges Band. Verworfen: Creme als Hauptfläche mit dunkelgrauer Schrift (wirkte flach und drehte den
-  Markenlook um), mehrere bunte Wechsel (Hellblau neben warmem Creme biss sich) und das Zitat auf Hellblau (fiel
-  aus der Reihe).
+  Kein farbiges Band über die volle Breite. Verworfen: Creme als Hauptfläche mit dunkelgrauer Schrift (wirkte flach
+  und drehte den Markenlook um), mehrere bunte Wechsel (Hellblau neben warmem Creme biss sich) und das Zitat als
+  hellblaues Band über die ganze Breite (fiel aus der Reihe).
+- **Farbige Flächen nur als Gegenstände auf der Seite,** innerhalb der normalen Ränder: die Einladungskarte im
+  Hero, der Laptop und die hellblaue Zitat-Karte. So bleibt Navy die Fläche und alles andere liegt darauf.
 - **Aufbau wie in einem Magazin:** Ab Tablet steht die Überschrift links und der Inhalt rechts (`Section`, auch
   beim Kontakt). Über jeder Überschrift eine kleine Zeile in Versalien mit kurzem orangem Strich. Abstände ca.
   110px zwischen Abschnitten auf dem Handy, 160px auf dem Desktop.
@@ -39,8 +41,9 @@ wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“
   Einleitung soll Mut machen und für Gestaltung werben, ohne negative Behauptung über den Standort: „Wo andere
   Stillstand sehen, ist Raum zum Gestalten. Es braucht nur den Mut, anzufangen.“ Die Absätze danach sind
   Johannes' Text.
-- **Zitat** auf Navy wie alles andere, hervorgehoben durch große Schrift und orange Anführungszeichen. Das öffnende
-  hängt in den Rand. Ein großes dekoratives „ oben links las sich wie zwei Kommas.
+- **Zitat als hellblaue Karte** mit abgerundeten Ecken, bündig mit den Überschriften. Oben rechts klebt schräg der
+  B-Sticker, wie auf dem Laptop. Anführungszeichen in Navy (Orange wäre auf Hellblau zu schwach), das öffnende
+  hängt in den Rand. Auf dem Desktop ist die Schrift größer, damit das Zitat die breite Karte füllt.
 - **Keine Gedankenstriche** (– und —) in den Texten der Website: Sie wirken wie KI-Text. Stattdessen Punkt,
   Doppelpunkt, Komma oder „und“. Gilt auch für neue Texte und Übersetzungen (siehe CLAUDE.md).
 - **Kontakt:** Die E-Mail-Adresse selbst ist der große Link (Betreff vorausgefüllt), darunter „Side Project
