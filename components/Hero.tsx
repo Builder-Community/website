@@ -52,7 +52,14 @@ export function Hero({
             <dt className="text-kicker font-semibold text-cream/55 uppercase">
               {t.whereLabel}
             </dt>
-            <dd className="mt-1.5 font-semibold">{t.place}</dd>
+            <dd className="mt-1.5 font-semibold">
+              {t.city}
+              <br />
+              {/* Etwas zurückgenommen, weil noch nicht endgültig */}
+              <span className="font-normal text-cream/70">
+                {t.venuePending}
+              </span>
+            </dd>
           </div>
           <div className="col-span-2 flex flex-wrap items-baseline justify-between gap-x-4 border-t border-cream/15 py-3">
             <dt className="text-kicker font-semibold text-cream/55 uppercase">
