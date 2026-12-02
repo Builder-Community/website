@@ -5,7 +5,7 @@ import { Container } from "./Container";
 
 type HeroProps = {
   t: Dictionary["hero"];
-  // Wochenzeit, z. B. „9–12 Uhr“ (aus campaign.ts formatiert)
+  // Beginn, z. B. „ab 11 Uhr“ (aus campaign.ts formatiert)
   time: string;
   // z. B. { label: "Erstes Treffen", day: "Sa, 28. November" }
   meetup: { label: string; day: string };

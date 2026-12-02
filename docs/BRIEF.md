@@ -1,7 +1,7 @@
 # Side Project Saturday · Website-Brief
 
-**Für:** Claude Code · **Von:** Johannes · **Stand:** 9. Oktober 2026, Stadt und Termine am 24. November 2026 aktualisiert
-**Domain:** munich.builder.community · **Kontakt:** hello@builder.community
+**Für:** Claude Code · **Von:** Johannes · **Stand:** 9. Oktober 2026, Stadt, Termine und Domain zuletzt am 2. Dezember 2026 aktualisiert
+**Domain:** builder.community · **Kontakt:** hello@builder.community
 
 ---
 
@@ -16,7 +16,7 @@
 
 ## 1. Worum es geht
 
-builder.community ist eine Community für Menschen, die eigene Projekte umsetzen. Los geht es in München mit **Side Project Saturday**: Jeden Samstag von 10 bis 13 Uhr trifft man sich in einem Café in der Münchner Innenstadt, trinkt Kaffee, erzählt von seinen Projekten und arbeitet, wer mag, gemeinsam weiter.
+builder.community ist eine Community für Menschen, die eigene Projekte umsetzen. Los geht es in München mit **Side Project Saturday**: Jeden Samstag ab 11 Uhr trifft man sich in einem Café in der Münchner Innenstadt, trinkt Kaffee, erzählt von seinen Projekten und arbeitet, wer mag, gemeinsam weiter.
 
 - Nicht nur Tech: Apps genauso wie Run Clubs, Podcasts, Vereine oder Kunstprojekte.
 - Kostenlos, ohne Anmeldung.
@@ -33,20 +33,20 @@ Fast alle Besucher kommen mobil. **Mobile first** heißt: zuerst für 360–430 
 
 ## 3. Zeitplan und Kampagnen-Zustände
 
-Die Website folgt dem Instagram-Fahrplan und darf vor dem Launch nichts verraten. Deshalb schaltet die Seite **automatisch nach Datum** um, ohne neues Deployment.
+Die Seite schaltet **automatisch nach Datum** um, ohne neues Deployment.
 
 | Wann | Instagram | Website-Zustand |
 |---|---|---|
-| seit 11.10.2026 | | `teaser`: „Wir verraten alles am 01.01.“ |
-| Anfang Dezember | Sneak-Peek-Post, ein paar Freunden folgen | `teaser` |
-| vor dem Launch | Ankündigungsvideo gedreht und für den 01.01. vorgeplant | **komplette Seite fertig, alle Zustände getestet** |
-| Fr, 01.01.2027, 12 Uhr | Ankündigungsvideo vor der Kamera, mit Ort und erstem Treffen: „Komm am 16.01. hierher.“ | ab 11:50 Uhr: volle Seite mit Ort (`venue`) |
-| bis zum ersten Treffen | Flyer verteilen | `venue` |
-| Sa, 16.01.2027 | Erstes Treffen, 10–13 Uhr | ab 13 Uhr: `running`, zeigt automatisch den nächsten Samstag |
+| 11.10.–02.12.2026 | | `teaser` |
+| seit 02.12.2026 | | volle Seite (`venue`), Ort „folgt in Kürze“ |
+| Fr, 01.01.2027 | Video, das die Idee erklärt (ohne Ankündigung vorher) | unverändert |
+| sobald der Ort feststeht | Ort bekannt geben | Ort eintragen, dann ist er sichtbar |
+| bis zum ersten Treffen | Flyer verteilen | |
+| Sa, 16.01.2027, ab 11 Uhr | Erstes Treffen | danach `running`: zeigt automatisch den nächsten Samstag |
 
-**Wichtig:** Fest stehen der Launch am **Fr, 01.01.2027 um 12 Uhr** (die Seite schaltet um 11:50 Uhr um) und das erste Treffen am **Sa, 16.01.2027, 10–13 Uhr**. Einen eigenen Ort-Drop gibt es nicht: Wer nach dem Video auf die Seite kommt, soll sofort wissen, wann und wo. Jedes sichtbare Datum (z. B. „01.01.“ im Teaser, OG-Bild) trotzdem immer aus `content/campaign.ts` ableiten und nie hart in Texte oder Komponenten schreiben. Eine Terminänderung muss eine Ein-Zeilen-Änderung in `campaign.ts` sein.
+**Wichtig:** Seit dem 02.12.2026 ist die volle Seite live, ohne geschlossenen Release am 01.01. Fest steht das erste Treffen am **Sa, 16.01.2027, ab 11 Uhr**. Der Ort folgt, sobald er feststeht. Jedes sichtbare Datum immer aus `content/campaign.ts` ableiten und nie hart in Texte oder Komponenten schreiben. Eine Terminänderung muss eine Ein-Zeilen-Änderung in `campaign.ts` sein.
 
-**Deadlines:** Teaser live seit 11.10.2026. Die gesamte Seite inklusive aller Zustände fertig und auf echten Handys getestet rechtzeitig **vor dem Launch am 01.01.2027**.
+**Deadlines:** Volle Seite live seit 02.12.2026, zunächst Kopfzeile und Hero. Die restlichen Abschnitte fertig und auf echten Handys getestet **bis zum Video am 01.01.2027**.
 
 ### Umsetzung
 
@@ -55,25 +55,25 @@ Die Website folgt dem Instagram-Fahrplan und darf vor dem Launch nichts verraten
 - Alle Zeitpunkte stehen zentral in `content/campaign.ts`, mit Offset (im Winter gilt `+01:00`):
 
 ```ts
-const launchTime = "2027-01-01T11:50:00+01:00"; // 10 Minuten vor dem Ankündigungsvideo
+const launchTime = "2026-12-02T10:00:00+01:00"; // ab hier volle Seite, kein Teaser mehr
 
 export const campaign = {
   timeZone: "Europe/Berlin",
   launchAt: launchTime,
-  venueRevealAt: launchTime,                            // Ort gleich zum Launch, kein eigener Ort-Drop
+  venueRevealAt: launchTime,                            // Ort sichtbar, sobald eingetragen
   firstMeetup: "2027-01-16",
-  weekly: { weekday: 6, start: "10:00", end: "13:00" }, // 6 = Samstag
+  weekly: { weekday: 6, start: "11:00", end: "12:30" }, // 6 = Samstag; angezeigt wird „ab 11 Uhr“
   skipDates: [],                                        // Ausfälle, z. B. "2027-03-27"
 };
 
 export const venue = {
-  name: "",     // spätestens bis zum Launch eintragen
+  name: "",     // eintragen, sobald der Ort feststeht
   address: "",
   mapsUrl: "",
 };
 ```
 
-- **Zustände:** `teaser` (vor `launchAt`) → `launch` (bis `venueRevealAt`; entfällt, wenn beide gleich sind) → `venue` (bis zum Ende des ersten Treffens) → `running` (danach: der nächste Samstag, der nicht in `skipDates` liegt; samstags vor 13 Uhr ist „heute" der nächste Termin).
+- **Zustände:** `teaser` (vor `launchAt`) → `launch` (bis `venueRevealAt`; entfällt, wenn beide gleich sind) → `venue` (bis zum Ende des ersten Treffens) → `running` (danach: der nächste Samstag, der nicht in `skipDates` liegt; samstags vor dem Ende des Treffens, intern 12:30 Uhr, ist „heute" der nächste Termin).
 - **Fallback:** Ist `venue.name` nach dem Reveal noch leer, steht dort „Ort folgt in Kürze". Nie ein leeres Feld.
 - **Vorschau-Route** `/vorschau/[zustand]` (`teaser`, `launch`, `venue`, `running`), damit alle Zustände vorab geprüft werden können. Nur lokal und in Vercel-Previews aktiv (`VERCEL_ENV !== "production"`), in Produktion 404 und `noindex`.
 - Ort und Termine kann Johannes unterwegs über github.com im Handy-Browser ändern. Ein Commit löst automatisch ein neues Deployment aus.
@@ -135,7 +135,7 @@ Johannes mag den Vibe und die Farbwirkung, findet die Seite aber zu überladen.
 - Maximal zwei Schriften. Kein Inter, kein Geist (zu generisch).
 - Das Font-Subset `latin` reicht (enthält ä, ö, ü, ß).
 - Schriftgrößen fließend mit `clamp()`: H1 auf dem Handy ca. 44–52 px, auf dem Desktop bis ca. 112 px.
-- Deutsche Typografie: „Anführungszeichen", Halbgeviertstrich bei Zeiträumen (10–13 Uhr), geschützte Leerzeichen (16.&nbsp;Januar, 10&nbsp;Uhr), `hyphens: auto` mit `lang="de"` nur im Fließtext, `text-wrap: balance` für Überschriften, `text-wrap: pretty` für Absätze.
+- Deutsche Typografie: „Anführungszeichen", Halbgeviertstrich bei Zeiträumen (16.–20.01.), geschützte Leerzeichen (16.&nbsp;Januar, ab&nbsp;11&nbsp;Uhr), `hyphens: auto` mit `lang="de"` nur im Fließtext, `text-wrap: balance` für Überschriften, `text-wrap: pretty` für Absätze.
 
 ### Layout, Rhythmus, Formen
 
@@ -171,7 +171,7 @@ Die Texte sind Entwürfe von Johannes und Claude. Sie stehen in `content/de.ts` 
 
 ### Zustand `teaser`
 
-Ein einziger Bildschirm, Navy, alles zentriert:
+Seit dem 02.12.2026 nicht mehr live; bleibt im Code, z. B. für spätere Städte. Ein einziger Bildschirm, Navy, alles zentriert:
 
 - B, groß, mit Stempel-Effekt
 - „Etwas startet in München."
@@ -191,7 +191,7 @@ Auf einem iPhone (390 × 844) muss ohne Scrollen sichtbar sein: Name, was es ist
 - Kleine Zeile darüber: Side Project Saturday
 - H1: Munich Builder Community
 - Lead: Einmal pro Woche treffen wir uns, um mit unseren eigenen Projekten München, Deutschland und die Welt ein Stück besser zu machen.
-- Fakten: Jeden Samstag · 10–13 Uhr · München Innenstadt
+- Fakten: Jeden Samstag · ab 11 Uhr · München Innenstadt
 - Termin-Hinweis je nach Zustand: „Erstes Treffen: Sa, 16. Januar" bzw. „Nächstes Treffen: Sa, 23. Januar"
 - Haupt-Button: WhatsApp-Community beitreten
 - Zweiter Link: Instagram ansehen →
@@ -207,14 +207,14 @@ Auf einem iPhone (390 × 844) muss ohne Scrollen sichtbar sein: Name, was es ist
 **3 · So läuft ein Samstag**
 Drei Schritte mit großen Ziffern 01 / 02 / 03:
 
-1. **Ankommen & Kaffee:** Ab 10 Uhr. Bestell dir was und setz dich dazu.
+1. **Ankommen & Kaffee:** Ab 11 Uhr. Bestell dir was und setz dich dazu.
 2. **Über Projekte reden:** Alle erzählen kurz, woran sie gerade arbeiten. Fragen, Feedback, Kontakte.
-3. **Gemeinsam weiterbauen:** Wer mag, bleibt und arbeitet am eigenen Projekt weiter, neben Leuten, die dasselbe tun. Bis 13 Uhr.
+3. **Gemeinsam weiterbauen:** Wer mag, bleibt und arbeitet am eigenen Projekt weiter, neben Leuten, die dasselbe tun.
 
 **4 · Nächstes Treffen (Navy, Orange-Akzent)**
 
-- `launch` (nur bei eigenem Ort-Drop, aktuell nicht geplant): Samstag, 16. Januar 2027 · 10–13 Uhr · Ort: wird am [Reveal-Datum] verraten. Dazu der Link „Folge uns auf Instagram, um es zuerst zu erfahren".
-- `venue`: Samstag, 16. Januar 2027 · 10–13 Uhr · [Café-Name], [Adresse] · „Route öffnen"
+- `launch` (nur bei eigenem Ort-Drop mit Datum, aktuell nicht geplant): Samstag, 16. Januar 2027 · ab 11 Uhr · Ort: wird am [Reveal-Datum] verraten. Dazu der Link „Folge uns auf Instagram, um es zuerst zu erfahren".
+- `venue`: Samstag, 16. Januar 2027 · ab 11 Uhr · [Café-Name], [Adresse] · „Route öffnen". Solange der Ort fehlt: „Ort folgt in Kürze“ und der Hinweis, dass WhatsApp-Community und Instagram ihn zuerst verraten.
 - `running`: nächster Samstag (automatisch berechnet), Ort aus `venue`, dazu die Zeile „Danach jeden Samstag".
 - Buttons: In Kalender speichern (`.ics`) · Google Kalender
 
@@ -233,7 +233,7 @@ Als aufklappbare Liste, am besten mit nativem `<details>`/`<summary>` (barrieref
 - **Muss ich mich anmelden?** Nein, komm einfach vorbei. In der WhatsApp-Community erfährst du, wenn sich etwas ändert.
 - **Brauche ich schon ein Projekt?** Nein. Eine Idee reicht, oder einfach Neugier. Manche Projekte entstehen erst am Tisch.
 - **Ist das nur was für Tech-Leute?** Nein. Ob App, Run Club, Podcast oder Verein: Es geht darum, eine Idee umzusetzen, nicht um Technik.
-- **Muss ich die ganzen drei Stunden bleiben?** Nein. Komm, wann du kannst, und geh, wann du musst.
+- **Muss ich die ganze Zeit bleiben?** Nein. Komm, wann du kannst, und geh, wann du musst.
 - **In welcher Sprache läuft das?** Deutsch und Englisch, je nachdem, wer am Tisch sitzt.
 - **Kann ich Freunde mitbringen?** Unbedingt.
 
@@ -250,7 +250,7 @@ B und builder.community · Instagram · hello@builder.community · Impressum · 
 Kleine Zeile: Gebaut an einem Samstag in München.
 
 **Mobile Leiste (dezent, optional)**
-Nach dem Hero erscheint eine schmale Leiste am unteren Rand: „Sa, 16.01. · 10 Uhr" und Button „Beitreten". Über dem Kontakt-Bereich blendet sie sich aus. Sie berücksichtigt `env(safe-area-inset-bottom)`. Wenn sie aufdringlich wirkt: weglassen.
+Nach dem Hero erscheint eine schmale Leiste am unteren Rand: „Sa, 16.01. · ab 11 Uhr" und Button „Beitreten". Über dem Kontakt-Bereich blendet sie sich aus. Sie berücksichtigt `env(safe-area-inset-bottom)`. Wenn sie aufdringlich wirkt: weglassen.
 
 ---
 
@@ -258,11 +258,11 @@ Nach dem Hero erscheint eine schmale Leiste am unteren Rand: „Sa, 16.01. · 10
 
 Deutsch ist Standard (`/`), Englisch liegt unter `/en`. Beide Wörterbücher teilen sich einen TypeScript-Typ, damit fehlende Übersetzungen beim Build auffallen. `hreflang`-Links setzen, `lang`-Attribut pro Sprache, Datumsformat über `Intl.DateTimeFormat` mit Zeitzone `Europe/Berlin`. Impressum und Datenschutz gibt es nur auf Deutsch.
 
-- **Teaser:** Something is starting in Munich. · For everyone who wants to bring an idea to life. · 1 Jan · Follow on Instagram
-- **Hero:** Side Project Saturday · Munich Builder Community · Once a week, we meet up to make Munich, Germany and the world a little better with our own projects. · Every Saturday · 10 am–1 pm · Munich city centre · First meetup: Sat, 16 January / Next meetup: Sat, 23 January · Join the WhatsApp community · See Instagram →
+- **Teaser** (nicht mehr live): Something is starting in Munich. · For everyone who wants to bring an idea to life. · 1 Jan · Follow on Instagram
+- **Hero:** Side Project Saturday · Munich Builder Community · Once a week, we meet up to make Munich, Germany and the world a little better with our own projects. · Every Saturday · from 11 am · Munich city centre · First meetup: Sat, 16 January / Next meetup: Sat, 23 January · Join the WhatsApp community · See Instagram →
 - **About:** Stronger together. · We build things we're excited about and create value for our future and our community. You don't need to know anything about code. All you need is the drive to bring an idea to life – you'll find the people who support you here. Because sharing ideas is what really moves them forward. · People build things like: App · Run club · Podcast · Startup · Art project · Club · Event series · something that doesn't have a name yet
-- **How a Saturday works:** 01 Arrive & grab a coffee: From 10 am. Order something and join the table. · 02 Talk about projects: Everyone shares briefly what they're working on. Questions, feedback, contacts. · 03 Keep building together: Stay and work on your own project next to people doing the same. Until 1 pm.
-- **Next meetup:** Saturday, 16 January 2027 · 10 am–1 pm · Location: revealed on [reveal date] · Follow us to find out first · Open route · Every Saturday after that · Add to calendar · Google Calendar
+- **How a Saturday works:** 01 Arrive & grab a coffee: From 11 am. Order something and join the table. · 02 Talk about projects: Everyone shares briefly what they're working on. Questions, feedback, contacts. · 03 Keep building together: Stay and work on your own project next to people doing the same.
+- **Next meetup:** Saturday, 16 January 2027 · from 11 am · Location: to be announced · Follow us to find out first · Open route · Every Saturday after that · Add to calendar · Google Calendar
 - **Quote:** "If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours." — Henry David Thoreau, *Walden* (1854)
 - **FAQ:**
   - Do I need to bring anything? Just an open mind for other people's ideas and the will to be inspired. If you want to work on your project, bring a laptop or notebook.
@@ -270,7 +270,7 @@ Deutsch ist Standard (`/`), Englisch liegt unter `/en`. Beide Wörterbücher tei
   - Do I need to sign up? No, just come by. The WhatsApp community lets you know if anything changes.
   - Do I need a project already? No. An idea is enough, or just curiosity. Some projects start at the table.
   - Is this only for tech people? No. App, run club, podcast or club: it's about bringing an idea to life, not about technology.
-  - Do I have to stay all three hours? No. Come when you can, leave when you need to.
+  - Do I have to stay the whole time? No. Come when you can, leave when you need to.
   - Which language? German and English, depending on who's at the table.
   - Can I bring friends? Absolutely.
 - **Contact:** Questions? Write to us. · Whether you have a question about the format or want to start Side Project Saturday in your city – we'd love to hear from you. · Ask a question · Start it in my city
@@ -284,8 +284,8 @@ Deutsch ist Standard (`/`), Englisch liegt unter `/en`. Beide Wörterbücher tei
 - Hero mit `100svh` statt `100vh`, damit nichts springt, wenn die Browserleiste ein- und ausfährt.
 - Tippflächen mindestens 44 × 44 px, kein horizontales Scrollen, Test ab 360 px Breite.
 - Sichtbare Fokus-Ringe (sky), Skip-Link „Zum Inhalt springen", genau eine H1 pro Seite.
-- **Meta:** Titel „Side Project Saturday · Munich Builder Community", Beschreibung „Jeden Samstag 10–13 Uhr in der Münchner Innenstadt: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung." Im Teaser: „Munich Builder Community · 01.01." und „Etwas startet in München." Jeweils auch auf Englisch.
-- **Link-Vorschau:** OG-Bild 1200 × 630 mit `next/og` im Branding (Navy, B, „Side Project Saturday · München · Samstags 10–13 Uhr"), im Teaser eine eigene Version mit „01.01.". Das OG-Bild muss mit dem Zustand wechseln.
+- **Meta:** Titel „Side Project Saturday · Munich Builder Community", Beschreibung „Jeden Samstag ab 11 Uhr in der Münchner Innenstadt: Kaffee, Austausch und Zeit für eigene Projekte. Kostenlos, ohne Anmeldung." Im Teaser: „Munich Builder Community · 01.01." und „Etwas startet in München." Jeweils auch auf Englisch.
+- **Link-Vorschau:** OG-Bild 1200 × 630 mit `next/og` im Branding (Navy, B, „Side Project Saturday · München · Samstags ab 11 Uhr"), im Teaser eine eigene Version mit „01.01.". Das OG-Bild muss mit dem Zustand wechseln.
 - **Kalender:** Route `/termin.ics` für das nächste Treffen (Zeiten in UTC, stabile UID, Ort sobald bekannt), dazu ein Google-Kalender-Link.
 - **Strukturierte Daten:** JSON-LD `Event` für das nächste Treffen, sobald der Ort bekannt ist (`isAccessibleForFree: true`, `eventAttendanceMode: OfflineEventAttendanceMode`).
 - **Icons:** `app/icon.svg`, `app/apple-icon.png`, `app/favicon.ico` und ein Manifest mit den maskable Icons. Alle Dateien liegen bei (siehe Abschnitt 10).
@@ -338,7 +338,7 @@ design/inspiration/             Screenshots von Johannes
 - `png/icon-192-maskable.png`, `png/icon-512-maskable.png` → Manifest
 - Das B ist aus dem handgezeichneten Original vektorisiert. Bitte nicht nachzeichnen oder „glätten", die Unregelmäßigkeit ist gewollt.
 
-**Tests für `lib/state.ts`** (mindestens): jeder Zustandswechsel genau an seinem Zeitpunkt, kurz vor und kurz nach Ende eines Treffens (z. B. 12:59 vs. 13:01), übersprungene Termine in `skipDates`, Jahreswechsel, Sommer-/Winterzeit.
+**Tests für `lib/state.ts`** (mindestens): jeder Zustandswechsel genau an seinem Zeitpunkt, kurz vor und kurz nach Ende eines Treffens (z. B. 12:29 vs. 12:31), übersprungene Termine in `skipDates`, Jahreswechsel, Sommer-/Winterzeit.
 
 ---
 
@@ -352,7 +352,7 @@ design/inspiration/             Screenshots von Johannes
 6. **Termin-Extras:** `.ics`, Google-Kalender-Link, JSON-LD.
 7. **Meta:** Titel, Beschreibungen, OG-Bilder (Teaser und Hauptseite), Icons, Manifest, theme-color, 404.
 8. **Recht:** Impressum, Datenschutz.
-9. **Domain:** `munich.builder.community` als Produktion, `builder.community` und `www.builder.community` leiten vorerst dorthin weiter. Beim DNS-Anbieter nur ergänzen: Die bestehenden Zoho-Mail-Einträge (MX, SPF, DKIM) bleiben unverändert.
+9. **Domain:** `builder.community` als Produktion, `www.builder.community` und `munich.builder.community` leiten dorthin weiter. Beim DNS-Anbieter nur ergänzen: Die bestehenden Zoho-Mail-Einträge (MX, SPF, DKIM) bleiben unverändert.
 10. **QA:** Checkliste aus Abschnitt 13.
 
 **Tipp für Johannes:** Mit `npm run dev -- --hostname 0.0.0.0` ist die Seite im Heimnetz erreichbar. Dann auf dem Handy `http://<IP-des-Laptops>:3000` öffnen und live mitschauen.
@@ -365,8 +365,8 @@ design/inspiration/             Screenshots von Johannes
 2. Link zur WhatsApp-Community (bis dahin Platzhalter)
 3. Impressum: eigene Adresse oder Adressdienst?
 4. Bei welchem Anbieter liegt builder.community (für DNS)?
-5. Umschaltzeitpunkte: erledigt. Launch am 01.01. um 12 Uhr (Seite schaltet um 11:50 Uhr um), Ort gleich zum Launch, kein eigener Ort-Drop
-6. Ort: spätestens bis zum Launch eintragen (aktuell noch offen)
+5. Umschaltzeitpunkte: erledigt. Volle Seite seit 02.12.2026, kein geschlossener Release am 01.01.; am 01.01. kommt das Video
+6. Ort: eintragen, sobald er feststeht (bis dahin „Ort folgt in Kürze“)
 7. Ausfälle: bisher keine (Weihnachten und Neujahr liegen vor dem ersten Treffen)
 8. Optional: handgezeichnete Akzente, Fotos ab dem ersten Treffen
 
