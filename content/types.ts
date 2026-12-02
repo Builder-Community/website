@@ -29,6 +29,59 @@ export type Dictionary = {
     cta: string;
     instagram: string;
   };
+  about: {
+    kicker: string;
+    title: string;
+    text: string;
+    examplesLabel: string;
+    // Das letzte Beispiel erscheint gestrichelt, wie ein Platzhalter
+    examples: string[];
+  };
+  steps: {
+    kicker: string;
+    title: string;
+    // Der Beginn wird eingesetzt, z. B. arrive.text("ab 11 Uhr")
+    arrive: { title: string; text: (time: string) => string };
+    talk: { title: string; text: string };
+    build: { title: string; text: string };
+  };
+  why: {
+    kicker: string;
+    title: string;
+    // Der erste Absatz steht größer, darunter die übrigen
+    intro: string;
+    paragraphs: string[];
+  };
+  quote: {
+    // Name des Abschnitts für Screenreader
+    label: string;
+    text: string;
+    author: string;
+    source: string;
+    year: string;
+  };
+  faq: {
+    kicker: string;
+    title: string;
+    items: { question: string; answer: string }[];
+  };
+  meetup: {
+    weekday: string;
+    afterwards: string;
+  };
+  contact: {
+    title: string;
+    text: string;
+    // Betreffzeilen der E-Mails
+    questionSubject: string;
+    citySubject: string;
+    cityLink: string;
+  };
+  footer: {
+    // Name der Navigation für Screenreader
+    nav: string;
+    madeIn: string;
+  };
   teaser: {
     title: string;
     subline: string;

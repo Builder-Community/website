@@ -53,10 +53,25 @@
   --text-teaser-title: clamp(1.75rem, 0.95rem + 3.3vw, 3.5rem);
   --text-teaser-title--line-height: 1.05;
   --text-teaser-title--letter-spacing: -0.02em;
-  /* Das große Datum im Teaser („08.11.“): ca. 104px auf dem Handy, bis 176px */
-  --text-teaser-date: clamp(6.5rem, 4rem + 9vw, 11rem);
-  --text-teaser-date--line-height: 0.9;
-  --text-teaser-date--letter-spacing: -0.03em;
+  /* Das große Datum (Teaser, nächstes Treffen): ca. 104px auf dem Handy, bis 176px */
+  --text-big-date: clamp(6.5rem, 4rem + 9vw, 11rem);
+  --text-big-date--line-height: 0.9;
+  --text-big-date--letter-spacing: -0.03em;
+  /* Abschnittsüberschriften (h2): ca. 36px auf dem Handy, bis 68px */
+  --text-heading: clamp(2.25rem, 1.55rem + 2.9vw, 4.25rem);
+  --text-heading--line-height: 1;
+  --text-heading--letter-spacing: -0.02em;
+  /* Zitat und Einleitungen in der Überschriftenschrift: ca. 24px, bis 40px */
+  --text-quote: clamp(1.5rem, 1.2rem + 1.4vw, 2.5rem);
+  --text-quote--line-height: 1.2;
+  --text-quote--letter-spacing: -0.01em;
+  /* Große Ziffern im Ablauf (01, 02, 03): ca. 48px, bis 72px */
+  --text-step: clamp(3rem, 2.4rem + 2.4vw, 4.5rem);
+  --text-step--line-height: 0.9;
+  --text-step--letter-spacing: -0.03em;
+  /* Die E-Mail-Adresse im Kontakt: ca. 22px, bis 36px. Passt ab 360px in eine Zeile. */
+  --text-email: clamp(1.375rem, 1rem + 1.8vw, 2.25rem);
+  --text-email--line-height: 1.2;
 
   /* Ecken: einheitlich und klein. Es gibt nur diesen einen Radius (rounded-brand). */
   --radius-*: initial;
@@ -99,6 +114,29 @@
   color: var(--color-ink);
   --link-color: var(--color-navy);
   --focus-color: var(--color-navy);
+}
+
+/*
+ * Abschnitte blenden beim Hereinscrollen einmal dezent ein (Deckkraft, 12px Versatz).
+ * Nur mit CSS-Scroll-Animationen, ganz ohne JavaScript: Browser, die das nicht
+ * können, zeigen alles sofort. Wer „Bewegung reduzieren“ eingestellt hat, sieht
+ * keine Animation.
+ */
+@utility reveal {
+  @media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 200px;
+    }
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
 }
 
 @utility surface-sky {

@@ -34,7 +34,7 @@ export function Teaser({ t, legal, date, instagramUrl }: TeaserProps) {
             </span>{" "}
             <time
               dateTime={date.dateTime}
-              className="mt-2 font-display text-teaser-date font-extrabold text-orange"
+              className="mt-2 font-display text-big-date font-extrabold text-orange"
             >
               {date.label}
             </time>

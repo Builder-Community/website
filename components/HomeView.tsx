@@ -9,10 +9,18 @@ import {
   type Locale,
 } from "@/lib/format";
 import { type CampaignState, localDateTime, type Meetup } from "@/lib/state";
+import { About } from "./About";
+import { Contact } from "./Contact";
+import { Faq } from "./Faq";
+import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { Hero } from "./Hero";
+import { NextMeetup } from "./NextMeetup";
 import { Placeholder } from "./Placeholder";
+import { Quote } from "./Quote";
+import { Steps } from "./Steps";
 import { Teaser } from "./Teaser";
+import { Why } from "./Why";
 
 type HomeViewProps = {
   t: Dictionary;
@@ -45,6 +53,12 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
     );
   }
 
+  const time = formatStartTime(campaign.weekly.start, locale);
+  const meetupLabel = meetup.isFirst ? t.hero.firstMeetup : t.hero.nextMeetup;
+
+  // Reihenfolge der Seite: was, wie, warum, Zitat, Fragen, dann noch einmal das
+  // Treffen mit Button und zum Schluss Kontakt. Die Flächen wechseln dabei:
+  // Navy, Creme, Navy, Hellblau, Creme, Navy.
   return (
     <>
       {/* Ohne languageNav kein Sprachumschalter: Den gibt es erst wieder,
@@ -53,16 +67,40 @@ export function HomeView({ t, locale, state, meetup }: HomeViewProps) {
       <main id="inhalt">
         <Hero
           t={t.hero}
-          time={formatStartTime(campaign.weekly.start, locale)}
+          time={time}
           meetup={{
-            label: meetup.isFirst ? t.hero.firstMeetup : t.hero.nextMeetup,
+            label: meetupLabel,
             day: formatMeetupDay(meetup.date, locale),
           }}
           whatsappUrl={links.whatsapp}
           instagramUrl={links.instagram}
         />
-        {/* Etappe 3: Worum es geht, So läuft ein Samstag, Nächstes Treffen, … */}
+        <About t={t.about} />
+        <Steps t={t.steps} time={time} />
+        <Why t={t.why} />
+        <Quote t={t.quote} />
+        <Faq t={t.faq} />
+        <NextMeetup
+          label={meetupLabel}
+          date={{
+            // Mittags UTC: So bleibt es in jeder Zeitzone derselbe Kalendertag.
+            label: formatShortDate(`${meetup.date}T12:00:00Z`, locale),
+            dateTime: meetup.date,
+          }}
+          when={`${t.meetup.weekday}, ${time}`}
+          where={`${t.hero.city} · ${t.hero.venuePending}`}
+          afterwards={t.meetup.afterwards}
+          cta={t.hero.cta}
+          whatsappUrl={links.whatsapp}
+        />
+        <Contact t={t.contact} email={links.email} />
       </main>
+      <Footer
+        t={t.footer}
+        legal={t.legal}
+        instagramUrl={links.instagram}
+        whatsappUrl={links.whatsapp}
+      />
     </>
   );
 }

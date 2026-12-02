@@ -32,6 +32,126 @@ export const de: Dictionary = {
     cta: "WhatsApp-Community beitreten",
     instagram: "Instagram ansehen",
   },
+  about: {
+    kicker: "Worum es geht",
+    title: "Gemeinsam sind wir stärker.",
+    text: "Wir bauen an Dingen, die uns begeistern, und schaffen damit einen Mehrwert für unsere Zukunft und die Gemeinschaft. Dafür musst du nichts mit Code am Hut haben. Du brauchst nur den inneren Antrieb, eine Idee zum Leben zu erwecken – das Umfeld, das dich dabei unterstützt, findest du hier. Denn der Austausch ist das, was Ideen wirklich weiterbringt.",
+    examplesLabel: "Woran hier gebaut wird, zum Beispiel:",
+    examples: [
+      "App",
+      "Run Club",
+      "Podcast",
+      "Startup",
+      "Kunstprojekt",
+      "Verein",
+      "Event-Reihe",
+      "etwas, das noch keinen Namen hat",
+    ],
+  },
+  steps: {
+    kicker: "Ablauf",
+    title: "So läuft ein Samstag",
+    arrive: {
+      title: "Ankommen & Kaffee",
+      text: (time) => `Los geht’s ${time}. Bestell dir was und setz dich dazu.`,
+    },
+    talk: {
+      title: "Über Projekte reden",
+      text: "Alle erzählen kurz, woran sie gerade arbeiten. Fragen, Feedback, Kontakte.",
+    },
+    build: {
+      title: "Gemeinsam weiterbauen",
+      text: "Wer mag, bleibt und arbeitet am eigenen Projekt weiter, neben Leuten, die dasselbe tun.",
+    },
+  },
+  why: {
+    kicker: "Hintergrund",
+    title: "Warum jetzt?",
+    intro:
+      "Die Munich Builder Community ist aus einer Überzeugung entstanden: Dass Deutschland und Europa als Industriestandort an Attraktivität verlieren, ist auch eine Chance.",
+    paragraphs: [
+      "Was können wir jetzt beitragen, um München, Deutschland, Europa und die Welt ein Stück besser zu machen? Wir glauben: Es braucht umso mehr Menschen, die ihre Träume verwirklichen. Denn wenn dir etwas wirklich wichtig ist, setzt du Energie frei, die sonst vielleicht nie ihr volles Potenzial entfalten würde. Genau daraus entstehen die Erfolge, die Deutschland jetzt braucht.",
+      "Ob Schauspielerin, Astronaut, Gründerin oder etwas ganz anderes: Jetzt ist die beste Zeit, unsere Träume gemeinsam voranzubringen – und die Welt auf unsere eigene Art ein kleines bisschen besser zu machen.",
+    ],
+  },
+  quote: {
+    label: "Zitat",
+    // Quelle geprüft: Schlusskapitel von „Walden“. Wird oft anderen zugeschrieben.
+    // Mit den Anführungszeichen der Sprache: „…“ auf Deutsch, “…” auf Englisch
+    text: "„Wenn man vertrauensvoll in Richtung seiner Träume voranschreitet und sich bemüht, das Leben zu verwirklichen, das man sich vorstellt, werden sich Erfolge einstellen, die man in gewöhnlichen Stunden nicht für möglich hielt.“",
+    author: "Henry David Thoreau",
+    source: "Walden",
+    year: "1854",
+  },
+  faq: {
+    kicker: "Fragen & Antworten",
+    title: "Gut zu wissen",
+    items: [
+      {
+        question: "Muss ich mich anmelden?",
+        answer:
+          "Nein, komm einfach vorbei. In der WhatsApp-Community erfährst du, wenn sich etwas ändert.",
+      },
+      {
+        question: "Was kostet das?",
+        answer: "Nichts. Nur deinen Kaffee zahlst du selbst.",
+      },
+      {
+        // Sobald der Ort feststeht, hier und bei hero.venuePending anpassen.
+        question: "Wo genau findet es statt?",
+        answer:
+          "In einem Café in München. Den genauen Ort geben wir bald bekannt, zuerst in der WhatsApp-Community und auf Instagram.",
+      },
+      {
+        question: "Brauche ich schon ein Projekt?",
+        answer:
+          "Nein. Eine Idee reicht, oder einfach Neugier. Manche Projekte entstehen erst am Tisch.",
+      },
+      {
+        question: "Ist das nur was für Tech-Leute?",
+        answer:
+          "Nein. Ob App, Run Club, Podcast oder Verein: Es geht darum, eine Idee umzusetzen, nicht um Technik.",
+      },
+      {
+        question: "Ich kenne dort niemanden. Ist das komisch?",
+        answer:
+          "Überhaupt nicht, beim ersten Mal geht es fast allen so. Am Anfang erzählt jede Person kurz, woran sie gerade arbeitet. So kommt man schnell ins Gespräch.",
+      },
+      {
+        question: "Was soll ich mitbringen?",
+        answer:
+          "Offenheit für die Ideen anderer und Lust, dich inspirieren zu lassen. Wenn du an deinem Projekt arbeiten willst, nimm Laptop oder Notizbuch mit.",
+      },
+      {
+        question: "Wie lange geht ein Treffen?",
+        answer:
+          "Ein festes Ende gibt es nicht. Komm, wann du kannst, und geh, wann du musst.",
+      },
+      {
+        question: "In welcher Sprache läuft das?",
+        answer: "Deutsch und Englisch, je nachdem, wer am Tisch sitzt.",
+      },
+      {
+        question: "Kann ich Freunde mitbringen?",
+        answer: "Unbedingt.",
+      },
+    ],
+  },
+  meetup: {
+    weekday: "Samstag",
+    afterwards: "Danach jeden Samstag.",
+  },
+  contact: {
+    title: "Fragen? Schreib uns.",
+    text: "Ob Frage zum Ablauf oder Lust, Side Project Saturday in deiner Stadt zu starten – wir freuen uns auf deine Nachricht.",
+    questionSubject: "Frage zu Side Project Saturday",
+    citySubject: "Side Project Saturday in meiner Stadt",
+    cityLink: "Side Project Saturday in deiner Stadt starten",
+  },
+  footer: {
+    nav: "Links",
+    madeIn: "Gebaut an einem Samstag in München.",
+  },
   teaser: {
     title: "Etwas Neues kommt nach München.",
     subline: "Für alle, die eine Idee zum Leben erwecken wollen.",
