@@ -73,7 +73,7 @@ export const de: Dictionary = {
       "Die Munich Builder Community ist aus einer Überzeugung entstanden: In jedem Rückgang steckt auch Raum zum Gestalten. Es braucht nur den Mut, anzufangen.",
     paragraphs: [
       "Was können wir jetzt beitragen, um München, Deutschland, Europa und die Welt ein Stück besser zu machen? Wir glauben: Es braucht umso mehr Menschen, die ihre Träume verwirklichen. Denn wenn dir etwas wirklich wichtig ist, setzt du Energie frei, die sonst vielleicht nie ihr volles Potenzial entfalten würde. Genau daraus entstehen die Erfolge, die Deutschland jetzt braucht.",
-      "Ob Schauspielerin, Astronaut, Gründerin oder etwas ganz anderes: Jetzt ist die beste Zeit, unsere Träume gemeinsam voranzubringen und die Welt auf unsere eigene Art ein kleines bisschen besser zu machen.",
+      "Ob Schauspieler, Astronaut, Gründer oder etwas ganz anderes: Jetzt ist die beste Zeit, unsere Träume gemeinsam voranzubringen und die Welt auf unsere eigene Art ein kleines bisschen besser zu machen.",
     ],
   },
   quote: {
@@ -106,7 +106,7 @@ export const de: Dictionary = {
       {
         question: "Ich kenne dort niemanden. Ist das komisch?",
         answer:
-          "Überhaupt nicht, beim ersten Mal geht es fast allen so. Am Anfang erzählt jede Person kurz, woran sie gerade arbeitet. So kommt man schnell ins Gespräch.",
+          "Überhaupt nicht, beim ersten Mal geht es fast allen so. Am Anfang erzählen alle kurz, woran sie gerade arbeiten. So kommt man schnell ins Gespräch.",
       },
       {
         question: "Kostet das etwas? Muss ich mich anmelden?",

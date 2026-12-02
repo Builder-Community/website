@@ -47,6 +47,8 @@ wie zeigt man das, statt es zu erzählen? (Steve Krug: „Don't make me think“
   hängt in den Rand. Auf dem Desktop ist die Schrift größer, damit das Zitat die breite Karte füllt.
 - **Keine Gedankenstriche** (– und —) in den Texten der Website: Sie wirken wie KI-Text. Stattdessen Punkt,
   Doppelpunkt, Komma oder „und“. Gilt auch für neue Texte und Übersetzungen (siehe CLAUDE.md).
+- **Nicht gendern:** „Schauspieler, Astronaut, Gründer“ statt -in-Formen, „alle erzählen, woran sie arbeiten“
+  statt „jede Person“. Natürliche Sprache statt Konstruktionen.
 - **Kontakt:** Die E-Mail-Adresse selbst ist der große Link (Betreff vorausgefüllt), darunter „Side Project
   Saturday in deiner Stadt starten“. Statt zwei Buttons, weil man die Adresse so auch sieht und abschreiben kann.
 - **Fragen & Antworten kurz gehalten (7 statt 10):** nur, was die Seite nicht schon beantwortet, die wichtigsten
