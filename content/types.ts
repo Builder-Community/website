@@ -58,7 +58,7 @@ export type Dictionary = {
   quote: {
     // Name des Abschnitts für Screenreader
     label: string;
-    // Anführungszeichen der Sprache; sie werden orange hervorgehoben
+    // Anführungszeichen der Sprache, z. B. „ und “
     open: string;
     close: string;
     text: string;
